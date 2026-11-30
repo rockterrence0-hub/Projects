@@ -23,6 +23,10 @@ sms-terms/index.html SMS terms (linked from SMS flows, keep live)
 
 ## Publishing (Netlify)
 
+A deploy **replaces the whole live site** with this folder. As of 2026-11-30 the live site
+had only `/`, `/privacy/` and `/sms-terms/`, all included here. If you have added pages
+since, copy them in first. Use a Netlify deploy preview before publishing to production.
+
 The live site is on Netlify. Either drag this folder onto the site's **Deploys** page,
 or connect this GitHub repo/branch in **Site configuration → Build & deploy** with
 no build command and publish directory `/`.

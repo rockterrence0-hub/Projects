@@ -7,16 +7,16 @@
 <meta name="description" content="Basalta builds custom business apps without code: client portals, CRMs, inventory tracking and automation. Fixed-price projects by Terrence Rock in Ajax, Ontario.">
 <meta name="theme-color" content="#0E1215">
 <link rel="canonical" href="https://basalta.ca/">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Basalta">
 <meta property="og:url" content="https://basalta.ca/">
 <meta property="og:title" content="Basalta | Custom business apps, built without code">
 <meta property="og:description" content="Turn the spreadsheets, notebooks and sticky notes your business runs on into a secure app that works on your phone. Scoped and priced before anything is built.">
 <meta name="twitter:card" content="summary">
-<link rel="preload" href="/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -27,8 +27,7 @@
   "founder": {"@type": "Person", "name": "Terrence Rock"},
   "slogan": "Foundation, care, progress",
   "description": "Custom business apps built without code: client portals, CRMs, inventory tracking and automation.",
-  "address": {"@type": "PostalAddress", "streetAddress": "15-75 Bayly St W #3020", "addressLocality": "Ajax", "addressRegion": "ON", "postalCode": "L1S 7K7", "addressCountry": "CA"},
-  "areaServed": "Ontario, Canada"
+  "address": {"@type": "PostalAddress", "streetAddress": "15-75 Bayly St W #3020", "addressLocality": "Ajax", "addressRegion": "ON", "postalCode": "L1S 7K7", "addressCountry": "CA"}
 }
 </script>
 <style>
@@ -99,16 +98,16 @@ a{color:inherit}
 .nav-links a:not(.btn):hover{color:#fff}
 .nav-links .btn{min-height:42px;padding:0 20px;font-size:15px}
 .menu{display:none}
-@media (max-width:880px){
+@media (max-width:1000px){
   .nav-links{display:none}
   .menu{display:block;position:relative}
   .menu summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1.5px solid #4A5864;border-radius:999px;color:#fff;font-weight:600;font-size:15px}
   .menu summary::-webkit-details-marker{display:none}
   .menu[open] summary{border-color:var(--ember)}
   .menu-panel{position:absolute;right:0;top:calc(100% + 10px);width:min(280px,calc(100vw - 32px));background:var(--basalt-2);border:1px solid var(--basalt-line);border-radius:18px;padding:10px;display:grid;box-shadow:0 24px 48px rgba(0,0,0,.45)}
-  .menu-panel a{color:#EDEFF1;text-decoration:none;padding:12px 14px;border-radius:10px;font-size:16px}
-  .menu-panel a:hover{background:#1F272E}
-  .menu-panel .btn{margin-top:6px;color:var(--basalt)}
+  .menu-panel a:not(.btn){color:#EDEFF1;text-decoration:none;padding:12px 14px;border-radius:10px;font-size:16px}
+  .menu-panel a:not(.btn):hover{background:#1F272E}
+  .menu-panel .btn{margin-top:6px}
 }
 
 /* hero */
@@ -387,13 +386,13 @@ footer{background:var(--night);color:var(--mist-2);padding:44px 0}
     <div class="about-copy">
       <p class="kicker">Who you’re working with</p>
       <h2 class="h2">Built by someone who has worked inside systems that have to be right every day.</h2>
-      <p>I’m Terrence Rock, based in Ajax, Ontario. My background is in IT and public transit scheduling systems: work where a wrong record means a missed shift or a stranded rider. I bring that same discipline to small businesses that have outgrown their spreadsheets.</p>
+      <p>I’m Terrence Rock, based in Ajax, Ontario. My background is in IT and public transit scheduling systems: work where the schedule has to be right every day. I bring that same discipline to small businesses that have outgrown their spreadsheets.</p>
       <p>I build on no-code platforms such as Glide. That keeps your costs down, gets a working app in your hands in weeks, and means you can see and change the work yourself.</p>
       <ul class="clean skills" aria-label="Skills">
         <li><b>Systems thinking</b><span>Mapping how work actually flows before deciding what to build.</span></li>
         <li><b>App design and build</b><span>Client portals, CRMs and trackers on Glide and other no-code platforms.</span></li>
         <li><b>Automation</b><span>Reminder emails, invoice numbering, payment confirmations, text messaging and calendar booking.</span></li>
-        <li><b>Data cleanup</b><span>Importing years of messy spreadsheets into a structure that holds up.</span></li>
+        <li><b>Data cleanup</b><span>Importing and cleaning your existing spreadsheets into a structure that holds up.</span></li>
         <li><b>Product building</b><span>Taking an idea to a live product with payments, subscriptions and automated email.</span></li>
       </ul>
     </div>
@@ -411,7 +410,7 @@ footer{background:var(--night);color:var(--mist-2);padding:44px 0}
       <article class="principle">
         <h3>Look for the work nobody should be doing</h3>
         <p>The best fixes remove a task entirely: the reminder you forget, the call you miss, the count you redo.</p>
-        <p class="proof">Never Lose a Lead texts a missed caller within about a minute and books the callback.</p>
+        <p class="proof">Never Lose a Lead texts a missed caller within about a minute and puts their request on your calendar.</p>
       </article>
     </div>
   </div>
@@ -530,9 +529,9 @@ footer{background:var(--night);color:var(--mist-2);padding:44px 0}
       <p class="lede">When you are on a job and miss a call, the customer usually calls the next company. Never Lose a Lead sends them a text within about a minute, offers a callback or estimate time, and puts the request on your calendar.</p>
       <p class="small">Built for Durham Region and GTA trades such as HVAC, plumbing, electrical and garage doors. Founding clients get a free 14-day pilot. Every text identifies the sender and includes a simple way to opt out by replying STOP.</p>
       <div class="leads-links">
-        <a class="btn btn-ember" href="mailto:hello@basalta.ca?subject=Never%20Lose%20a%20Lead%20pilot">Request a free pilot</a>
-        <a href="/sms-terms/">SMS terms</a>
-        <a href="/privacy/">Privacy policy</a>
+        <a class="btn btn-ember" href="mailto:hello@basalta.ca?subject=Never%20Lose%20a%20Lead%20pilot">Request a pilot</a>
+        <a href="sms-terms/">SMS terms</a>
+        <a href="privacy/">Privacy policy</a>
       </div>
     </div>
     <ol class="steps">
@@ -588,8 +587,12 @@ footer{background:var(--night);color:var(--mist-2);padding:44px 0}
       <p>Foundation, care, progress.</p>
     </div>
     <address>Basalta, Terrence Rock, sole proprietor<br>15-75 Bayly St W #3020, Ajax, Ontario, L1S 7K7, Canada<br><a href="mailto:hello@basalta.ca">hello@basalta.ca</a></address>
-    <nav aria-label="Legal"><a href="/sms-terms/">SMS terms</a><a href="/privacy/">Privacy policy</a></nav>
+    <nav aria-label="Legal"><a href="sms-terms/">SMS terms</a><a href="privacy/">Privacy policy</a></nav>
   </div>
 </footer>
+<script>
+document.querySelectorAll('.menu-panel a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').removeAttribute('open')})});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){var m=document.querySelector('.menu[open]');if(m){m.removeAttribute('open');m.querySelector('summary').focus()}}});
+</script>
 </body>
 </html>
