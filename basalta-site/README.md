@@ -3,12 +3,34 @@
 Static site for Basalta (Terrence Rock, Ajax, Ontario). No build step.
 
 ```
-index.html          home page (all styles inline in <style>, colour tokens on :root)
-favicon.svg         hexagon mark
-fonts/              self-hosted Fraunces + Inter variable fonts (OFL, licences included)
-privacy/index.html  privacy policy (linked from SMS flows, keep live)
-sms-terms/index.html SMS terms (linked from SMS flows, keep live)
+index.html                    home page
+never-lose-a-lead/index.html  Never Lose a Lead landing page (pilot form)
+thanks/index.html             shown after either form is sent
+assets/site.css               shared styles (colour tokens on :root)
+assets/site.js                phone menu + pinned "Start a project" button
+favicon.svg                   hexagon mark
+fonts/                        self-hosted Fraunces + Inter (OFL, licences included)
+privacy/index.html            privacy policy (linked from SMS flows, keep live)
+sms-terms/index.html          SMS terms (linked from SMS flows, keep live)
 ```
+
+## Forms (Netlify Forms)
+
+Two forms: `project` (home page) and `pilot` (Never Lose a Lead page). Netlify picks
+them up at deploy time. After the first deploy:
+
+1. In Netlify, open **Forms** and make sure **form detection** is enabled (redeploy once if
+   you had to turn it on).
+2. Under **Forms > Form notifications**, add an email notification to hello@basalta.ca
+   for each form.
+3. Send a test from each form and check it arrives.
+
+Spam is filtered by a hidden honeypot field. The free plan includes 100 submissions a month.
+
+## Swapping in real screenshots
+
+Each work card on the home page has a dark `case-art` block with drawn shapes. Put an image
+in `assets/work/` and replace the block's contents with `<img src="assets/work/NAME.png" alt="">`.
 
 ## Brand palette
 
@@ -26,7 +48,8 @@ sms-terms/index.html SMS terms (linked from SMS flows, keep live)
 Publish **only this `basalta-site/` folder**, not the whole repo.
 
 A deploy **replaces the whole live site** with this folder. As of 2026-11-30 the live site
-had only `/`, `/privacy/` and `/sms-terms/`, all included here. If you have added pages
+had only `/`, `/privacy/` and `/sms-terms/`, all included here (plus the new
+`/never-lose-a-lead/` and `/thanks/`). If you have added pages
 since, copy them in first. Use a Netlify deploy preview before publishing to production.
 
 - **Drag and drop:** drag the `basalta-site` folder onto the site's **Deploys** page.
