@@ -20,7 +20,7 @@ Terrence Rock, sole proprietor of **Basalta** (Ajax, Ontario). Builds custom bus
 
 ## Preferences
 - Brand colours `#0E1215` / `#FF8A3D` / `#F4F1EC` / `#4FD1C5` / `#B8480B`. Open to change; v2 uses them light-first (stone/white bg, basalt text, ember buttons, dark for emphasis)
-- Contact: Netlify form only for now (no booking link yet). Privacy policy still needs a section covering form data (name/email/message, stored by Netlify). Still needs from owner: starting price, screenshots, headshot, testimonials, demo app link
+- Contact: Netlify form only for now (no booking link yet). Privacy policy has a "Website forms" section (added 2026-12-01): promises no mailing list, no texts from forms, delete submissions once no longer needed. Still needs from owner: starting price, screenshots, headshot, testimonials, demo app link
 - Fonts: Fraunces (display) and Inter (body), self-hosted in `basalta-site/fonts/`
 - Do not invent testimonials, stats or credentials on the site
 - Take periodic memory checkpoints during sessions
