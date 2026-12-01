@@ -31,3 +31,4 @@ Terrence Rock, sole proprietor of **Basalta** (Ajax, Ontario). Builds custom bus
 - Take periodic memory checkpoints during sessions
 - Visual cohesion review (standing, from Terry 2026-12-01): after every site change, render desktop + mobile and proactively check headings match the content under them, screenshots read as distinct from cards, sibling cards align and fill evenly, no clipping/overlap, and the look matches LinkedIn/share image. Propose or fix without being asked; copy changes need his OK
 - Cohesion pass live 2026-12-01: About kicker uses ember-deep, DoulaDesk card has an "Ask about DoulaDesk" link (swap for demo link when one exists), Client portals card has a "Replaces email attachments and chasing clients for updates" line so all four build cards match
+- About section (live 2026-12-01): copy column widened (grid 1.22fr/1fr) so the "Built by someone…" heading is 4 lines on desktop and the right-hand notes stay one line each
