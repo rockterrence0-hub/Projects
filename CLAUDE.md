@@ -29,3 +29,4 @@ Terrence Rock, sole proprietor of **Basalta** (Ajax, Ontario). Builds custom bus
 - Fonts: Fraunces (display) and Inter (body), self-hosted in `basalta-site/fonts/`
 - Do not invent testimonials, stats or credentials on the site
 - Take periodic memory checkpoints during sessions
+- Visual cohesion review (standing, from Terry 2026-12-01): after every site change, render desktop + mobile and proactively check headings match the content under them, screenshots read as distinct from cards, sibling cards align and fill evenly, no clipping/overlap, and the look matches LinkedIn/share image. Propose or fix without being asked; copy changes need his OK
