@@ -149,6 +149,7 @@ ul.clean,ol.clean{list-style:none;margin:0;padding:0}
 .case-body{padding:24px 24px 26px;display:grid;gap:10px;align-content:start;flex:1}
 .case-for{font-size:14px;font-weight:600;color:var(--mineral-deep)}
 .case-body h3{font-size:26px}
+.case-logo{display:inline-block;width:34px;height:34px;vertical-align:-6px;margin-right:10px}
 .case dl{margin:4px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;font-size:14px;border-top:1px solid var(--line);padding-top:14px}
 .case dt{color:var(--muted)}
 .case dd{margin:0}
