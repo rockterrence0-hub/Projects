@@ -16,16 +16,19 @@ sms-terms/index.html          SMS terms (linked from SMS flows, keep live)
 
 ## Forms (Netlify Forms)
 
-Two forms: `project` (home page) and `pilot` (Never Lose a Lead page). Netlify picks
-them up at deploy time. After the first deploy:
+Two forms: `project` (home page) and `pilot` (Never Lose a Lead page). Until Netlify
+form detection is on, both forms fail, and they are the main call to action, so do this
+**before** publishing to production:
 
-1. In Netlify, open **Forms** and make sure **form detection** is enabled (redeploy once if
-   you had to turn it on).
-2. Under **Forms > Form notifications**, add an email notification to hello@basalta.ca
-   for each form.
-3. Send a test from each form and check it arrives.
+1. In Netlify, open **Forms** and enable **form detection**.
+2. Deploy this folder as a **deploy preview** (not production).
+3. Send a test from each form on the preview and check it appears under **Forms**.
+4. Under **Forms > Form notifications**, add an email notification to hello@basalta.ca
+   for each form, and confirm the test arrives by email.
+5. Then publish to production.
 
-Spam is filtered by a hidden honeypot field. The free plan includes 100 submissions a month.
+Spam is filtered by a hidden honeypot field (`bot-field`). Check Netlify's current plan
+limits for monthly submissions.
 
 ## Swapping in real screenshots
 

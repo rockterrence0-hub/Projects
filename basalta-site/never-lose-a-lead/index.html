@@ -33,7 +33,7 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "What does the caller receive?", "acceptedAnswer": {"@type": "Answer", "text": "A short text that identifies your business, offers a callback or estimate time, and includes a simple way to opt out by replying STOP."}},
+        {"@type": "Question", "name": "What does the caller receive?", "acceptedAnswer": {"@type": "Answer", "text": "A short text that identifies the sender, offers a callback or estimate time, and includes a simple way to opt out by replying STOP."}},
         {"@type": "Question", "name": "Do I still talk to the customer?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You receive a text with the caller's number and the time they chose, then confirm with them yourself."}},
         {"@type": "Question", "name": "What happens to callers' information?", "acceptedAnswer": {"@type": "Answer", "text": "It is used only to send the text reply, record the request on your calendar and let you follow up. It is not sold or used for marketing. Call and message records are kept for 90 days, then deleted."}},
         {"@type": "Question", "name": "What does the pilot cost?", "acceptedAnswer": {"@type": "Answer", "text": "Founding clients get a free 14-day pilot."}}
@@ -80,18 +80,18 @@
       <h1>Missed the call? Not the customer.</h1>
       <p class="hero-intro">When you’re on a job and miss a call, the customer usually calls the next company. Never Lose a Lead texts them within about a minute, offers a callback or estimate time, and puts the request on your calendar.</p>
       <div class="btn-row" data-hide-cta>
-        <a class="btn btn-primary" href="#pilot">Request a free pilot</a>
+        <a class="btn btn-primary" href="#pilot">Request a pilot</a>
         <a class="btn btn-line" href="#how">See how it works</a>
       </div>
       <p class="byline" style="display:block;font-size:15px;color:var(--muted)">For HVAC, plumbing, electrical and garage door companies in Durham Region and the GTA. Free 14-day pilot for founding clients.</p>
     </div>
     <div class="dark" style="border-radius:32px;padding:clamp(20px,4vw,36px);display:grid">
       <div class="sms-demo" style="border:0;padding:0;background:transparent" aria-label="Example text conversation">
-        <p class="sms-meta">Example: 1 minute after a missed call</p>
-        <p class="bubble in">Hi, it’s [Your Business]. Sorry we missed your call. Would you like a callback or an estimate? Reply with a time that suits you. Reply STOP to opt out.</p>
-        <p class="bubble out">Callback tomorrow morning please</p>
-        <p class="sms-label">Then, to you:</p>
-        <p class="bubble alert">Callback request: (905) 555-0142, tomorrow morning. Added to your calendar.</p>
+        <p class="sms-meta">Sample messages, from the SMS terms</p>
+      <p class="bubble in">Hi, this is Basalta Demo. Sorry we missed your call. Reply 1 for a callback or estimate tomorrow 9-11am, or 2 for tomorrow 2-4pm. Reply STOP to opt out.</p>
+      <p class="bubble out">1</p>
+      <p class="bubble in">Thanks! We’ve noted your request for tomorrow 9-11am. The owner will confirm shortly. Reply STOP to opt out.</p>
+      <p class="sms-label">Then, to you: a text with the caller’s number and the time they chose.</p>
       </div>
     </div>
   </div>
@@ -104,7 +104,7 @@
       <h2 class="h2">Three steps. You only step in at the end.</h2>
     </div>
     <ol class="clean steps steps-3">
-      <li><h3>A missed call gets a text</h3><p>The caller receives a short text, from your business, offering a callback or estimate time.</p></li>
+      <li><h3>A missed call gets a text</h3><p>The caller receives a short text offering a callback or estimate time. Each text identifies the sender.</p></li>
       <li><h3>They pick a time</h3><p>They reply with the option that suits them. The request lands on your calendar as a callback or estimate request.</p></li>
       <li><h3>You get the alert</h3><p>You receive a text with the caller’s number and the time they chose, then confirm with them yourself.</p></li>
     </ol>
@@ -118,7 +118,7 @@
       <h2 class="h2">Before you try it.</h2>
     </div>
     <div class="faq">
-      <details><summary>What does the caller receive?</summary><div class="answer"><p>A short text that identifies your business, offers a callback or estimate time, and includes a simple way to opt out by replying STOP. Full details are in the <a href="../sms-terms/">SMS terms</a>.</p></div></details>
+      <details><summary>What does the caller receive?</summary><div class="answer"><p>A short text that identifies the sender, offers a callback or estimate time, and includes a simple way to opt out by replying STOP. Full details are in the <a href="../sms-terms/">SMS terms</a>.</p></div></details>
       <details><summary>Do I still talk to the customer?</summary><div class="answer"><p>Yes. You receive a text with the caller’s number and the time they chose, then confirm with them yourself.</p></div></details>
       <details><summary>What happens to callers’ information?</summary><div class="answer"><p>It’s used only to send the text reply, record the request on your calendar and let you follow up. It isn’t sold or used for marketing. Call and message records are kept for 90 days, then deleted. See the <a href="../privacy/">privacy policy</a>.</p></div></details>
       <details><summary>What does the pilot cost?</summary><div class="answer"><p>Founding clients get a free 14-day pilot.</p></div></details>
@@ -134,9 +134,9 @@
       <p class="lede">Tell me about your business and I’ll be in touch about a free 14-day pilot.</p>
       <p class="contact-alt">Prefer email? <a href="mailto:hello@basalta.ca?subject=Never%20Lose%20a%20Lead%20pilot">hello@basalta.ca</a></p>
     </div>
-    <form class="form" name="pilot" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company-website">
+    <form class="form" name="pilot" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field">
       <input type="hidden" name="form-name" value="pilot">
-      <p class="hp"><label>Leave this empty <input name="company-website" tabindex="-1" autocomplete="off"></label></p>
+      <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
       <div class="form-row">
         <div class="field"><label for="p-name">Your name</label><input id="p-name" name="name" autocomplete="name" required></div>
         <div class="field"><label for="p-business">Business name</label><input id="p-business" name="business" autocomplete="organization" required></div>
@@ -155,14 +155,14 @@
         <div class="field"><label for="p-email">Email</label><input id="p-email" name="email" type="email" autocomplete="email" required></div>
       </div>
       <button class="btn btn-dark" type="submit">Request my pilot</button>
-      <p class="form-note">I’ll only use your details to reply about the pilot. See the <a href="../privacy/">privacy policy</a> and <a href="../sms-terms/">SMS terms</a>.</p>
+      <p class="form-note">I’ll only use your details to reply about the pilot. See the <a href="../privacy/">privacy policy</a>.</p>
     </form>
   </div>
 </section>
 
 </main>
 
-<a class="btn btn-dark mobile-cta hide" href="#pilot">Request a free pilot</a>
+<a class="btn btn-dark mobile-cta hide" href="#pilot">Request a pilot</a>
 
 <footer>
   <div class="wrap foot">

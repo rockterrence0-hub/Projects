@@ -57,6 +57,7 @@
       <span class="brand-word">BASALTA</span>
     </a>
     <nav class="nav-links" aria-label="Main">
+      <a href="#about">About</a>
       <a href="#build">What I build</a>
       <a href="#work">Work</a>
       <a href="#how">How it works</a>
@@ -67,7 +68,8 @@
     <details class="menu">
       <summary aria-label="Open menu">Menu</summary>
       <nav class="menu-panel" aria-label="Main">
-        <a href="#build">What I build</a>
+        <a href="#about">About</a>
+      <a href="#build">What I build</a>
         <a href="#work">Work</a>
         <a href="#how">How it works</a>
         <a href="#faq">FAQ</a>
@@ -146,7 +148,6 @@
         <span class="ico"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#B8480B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10.5" width="16" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg></span>
         <h3>Client portals</h3>
         <p>A private login where your clients see their information, send requests and fill in forms.</p>
-        <p class="replaces">Replaces <s>back-and-forth emails and paper forms</s></p>
       </article>
       <article class="card">
         <span class="ico"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#B8480B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5 12 12l9-4.5M12 12v9"/></svg></span>
@@ -221,29 +222,8 @@
   </div>
 </section>
 
-<!-- NEVER LOSE A LEAD TEASER -->
-<section class="section dark" id="leads">
-  <div class="wrap feature">
-    <div class="feature-copy">
-      <p class="kicker">For home-service trades</p>
-      <h2 class="h2">Missed a call on a job? Never Lose a Lead texts them back.</h2>
-      <p class="lede">Within about a minute, the caller gets a text offering a callback or estimate time, and the request lands on your calendar. Built for HVAC, plumbing, electrical and garage door companies in Durham Region and the GTA.</p>
-      <div class="btn-row">
-        <a class="btn btn-primary" href="never-lose-a-lead/">How it works</a>
-        <a class="btn btn-line" href="never-lose-a-lead/#pilot">Request a pilot</a>
-      </div>
-    </div>
-    <div class="sms-demo" aria-label="Example text conversation">
-      <p class="sms-meta">Example</p>
-      <p class="bubble in">Hi, it’s [Your Business]. Sorry we missed your call. Would you like a callback or an estimate? Reply with a time that suits you. Reply STOP to opt out.</p>
-      <p class="bubble out">Callback tomorrow morning please</p>
-      <p class="bubble alert">New callback request on your calendar</p>
-    </div>
-  </div>
-</section>
-
 <!-- ABOUT -->
-<section class="section" id="about">
+<section class="section alt" id="about">
   <div class="wrap about">
     <div class="about-copy">
       <p class="kicker">Who you’re working with</p>
@@ -274,8 +254,30 @@
   </div>
 </section>
 
+<!-- NEVER LOSE A LEAD TEASER -->
+<section class="section dark" id="leads">
+  <div class="wrap feature">
+    <div class="feature-copy">
+      <p class="kicker">For home-service trades</p>
+      <h2 class="h2">Missed a call on a job? Never Lose a Lead texts them back.</h2>
+      <p class="lede">Within about a minute, the caller gets a text offering a callback or estimate time, and the request lands on your calendar. Built for HVAC, plumbing, electrical and garage door companies in Durham Region and the GTA.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="never-lose-a-lead/">How it works</a>
+        <a class="btn btn-line" href="never-lose-a-lead/#pilot">Request a pilot</a>
+      </div>
+    </div>
+    <div class="sms-demo" aria-label="Example text conversation">
+      <p class="sms-meta">Sample messages, from the SMS terms</p>
+      <p class="bubble in">Hi, this is Basalta Demo. Sorry we missed your call. Reply 1 for a callback or estimate tomorrow 9-11am, or 2 for tomorrow 2-4pm. Reply STOP to opt out.</p>
+      <p class="bubble out">1</p>
+      <p class="bubble in">Thanks! We’ve noted your request for tomorrow 9-11am. The owner will confirm shortly. Reply STOP to opt out.</p>
+      <p class="sms-label">Then, to you: a text with the caller’s number and the time they chose.</p>
+    </div>
+  </div>
+</section>
+
 <!-- HOW IT WORKS -->
-<section class="section alt" id="how">
+<section class="section" id="how">
   <div class="wrap">
     <div class="head">
       <p class="kicker">How it works</p>
@@ -295,7 +297,7 @@
 </section>
 
 <!-- FAQ -->
-<section class="section" id="faq">
+<section class="section alt" id="faq">
   <div class="wrap faq-grid">
     <div class="head">
       <p class="kicker">Questions</p>
@@ -322,9 +324,9 @@
       <p class="lede">Describe your business and the thing that eats your week. I’ll reply with an honest answer on whether an app makes sense.</p>
       <p class="contact-alt">Prefer email? <a href="mailto:hello@basalta.ca">hello@basalta.ca</a><br>Based in Ajax, Ontario.</p>
     </div>
-    <form class="form" name="project" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="company-website">
+    <form class="form" name="project" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field">
       <input type="hidden" name="form-name" value="project">
-      <p class="hp"><label>Leave this empty <input name="company-website" tabindex="-1" autocomplete="off"></label></p>
+      <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
       <div class="form-row">
         <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
         <div class="field"><label for="f-business">Business <span class="opt">(optional)</span></label><input id="f-business" name="business" autocomplete="organization"></div>
