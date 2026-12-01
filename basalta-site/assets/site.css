@@ -107,7 +107,7 @@ ul.clean,ol.clean{list-style:none;margin:0;padding:0}
 .cell.hd{background:#ECEAE3;color:#6A7279;text-align:center;font-weight:600}
 .cell.warn{background:#FFF1A8}
 .cell.err{background:#F6C6C0;color:#9A1B10;font-weight:600}
-.phone{position:absolute;right:0;top:0;width:58%;background:var(--ink);border-radius:38px;padding:10px;box-shadow:0 40px 80px rgba(14,18,21,.28)}
+.phone{position:absolute;right:0;top:0;z-index:2;width:58%;background:var(--ink);border-radius:38px;padding:10px;box-shadow:0 40px 80px rgba(14,18,21,.28)}
 .screen{background:var(--bg);border-radius:29px;padding:20px 14px 16px;display:grid;gap:12px}
 .screen-title{font-family:var(--serif);font-weight:600;font-size:24px;line-height:1}
 .chips{display:flex;gap:6px;flex-wrap:wrap}
@@ -120,7 +120,7 @@ ul.clean,ol.clean{list-style:none;margin:0;padding:0}
 .tag{font-size:11px;font-weight:600;padding:4px 9px;border-radius:999px;white-space:nowrap;flex:none}
 .t-ok{background:var(--mineral-tint);color:#0B6B62}.t-due{background:#FBE3D0;color:#8A3A06}.t-new{background:#E3DED6;color:#3B444C}
 .add{background:var(--ember);color:var(--ink);font-weight:600;font-size:14px;border-radius:999px;min-height:42px;display:flex;align-items:center;justify-content:center}
-.sticky{position:absolute;left:2%;bottom:1%;width:48%;background:#FFE27A;color:#3a3320;font-family:'Caveat','Bradley Hand',cursive;font-weight:600;font-size:clamp(20px,2.4vw,26px);line-height:1.1;padding:18px 16px 22px;transform:rotate(-5deg);box-shadow:0 14px 26px rgba(14,18,21,.22);z-index:3}
+.sticky{position:absolute;left:2%;bottom:1%;width:48%;background:#FFE27A;color:#3a3320;font-family:'Caveat','Bradley Hand',cursive;font-weight:600;font-size:clamp(20px,2.4vw,26px);line-height:1.1;padding:18px 16px 22px;transform:rotate(-5deg);box-shadow:0 14px 26px rgba(14,18,21,.22);z-index:1}
 .sticky::before{content:'';position:absolute;left:50%;top:-9px;width:46px;height:16px;margin-left:-23px;background:rgba(255,255,255,.55);transform:rotate(3deg)}
 .scene-note{position:absolute;right:0;bottom:-4%;max-width:50%;z-index:4;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:13px 15px;font-size:13px;line-height:1.45;color:var(--ink-2);box-shadow:0 18px 36px rgba(14,18,21,.14)}
 .scene-note b{display:block;color:var(--mineral-deep);font-weight:600;margin-bottom:2px}
