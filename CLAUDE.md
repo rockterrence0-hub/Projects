@@ -33,3 +33,4 @@ Terrence Rock, sole proprietor of **Basalta** (Ajax, Ontario). Builds custom bus
 - Cohesion pass live 2026-12-01: About kicker uses ember-deep, DoulaDesk card has an "Ask about DoulaDesk" link (swap for demo link when one exists), Client portals card has a "Replaces email attachments and chasing clients for updates" line so all four build cards match
 - About section (live 2026-12-01): copy column widened (grid 1.22fr/1fr) so the "Built by someone…" heading is 4 lines on desktop and the right-hand notes stay one line each
 - Hero layering (2026-12-01): sticky note sits behind the phone (z-index sticky 1, phone 2); "Now automatic" card stays on top
+- CareDirectory card label (live 2026-12-01): "Built and run by Basalta" (was "Basalta’s own product", which implied DoulaDesk was not Basalta’s)
