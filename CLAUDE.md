@@ -6,7 +6,7 @@ Terrence Rock, sole proprietor of **Basalta** (Ajax, Ontario). Builds custom bus
 ## Projects
 | Name | What |
 |------|------|
-| **basalta.ca** | Static site in `basalta-site/` (publish that folder only), on Netlify. Redesigned 2026-11-30, light-first v2 with Netlify Forms + NLaL page on 2026-12-01, on branch `claude/basalta-professional-redesign-41x79i`, not yet deployed |
+| **basalta.ca** | Static site in `basalta-site/` (publish that folder only), on Netlify. Redesigned 2026-11-30, light-first v2 with Netlify Forms + NLaL page on 2026-12-01. Netlify now deploys from branch `claude/basalta-professional-redesign-41x79i` (base + publish dir `basalta-site`). Forms `project` and `pilot` have email alerts to hello@basalta.ca |
 | **Never Lose a Lead** | Missed-call text-back for Durham/GTA trades. Has SMS terms and privacy pages that must stay live |
 | **CareDirectory** | Basalta's own Ontario home care marketplace (gethomecaredirectory.com) |
 | **Soulful Doulas CRM** | Client work, now a template for other doula practices |
@@ -20,7 +20,7 @@ Terrence Rock, sole proprietor of **Basalta** (Ajax, Ontario). Builds custom bus
 
 ## Preferences
 - Brand colours `#0E1215` / `#FF8A3D` / `#F4F1EC` / `#4FD1C5` / `#B8480B`. Open to change; v2 uses them light-first (stone/white bg, basalt text, ember buttons, dark for emphasis)
-- Contact: Netlify form only for now (no booking link yet). Still needs from owner: starting price, screenshots, headshot, testimonials, demo app link
+- Contact: Netlify form only for now (no booking link yet). Privacy policy still needs a section covering form data (name/email/message, stored by Netlify). Still needs from owner: starting price, screenshots, headshot, testimonials, demo app link
 - Fonts: Fraunces (display) and Inter (body), self-hosted in `basalta-site/fonts/`
 - Do not invent testimonials, stats or credentials on the site
 - Take periodic memory checkpoints during sessions
