@@ -1,0 +1,6 @@
+# doulaledger.com and doulaledger.ca are domain aliases on this Netlify site.
+# Their home page shows the Doula Ledger page (rewrite, so the address bar keeps the domain).
+https://doulaledger.com/  /doula-ledger/  200!
+https://www.doulaledger.com/  /doula-ledger/  200!
+https://doulaledger.ca/  /doula-ledger/  200!
+https://www.doulaledger.ca/  /doula-ledger/  200!
