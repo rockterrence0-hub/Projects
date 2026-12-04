@@ -284,3 +284,23 @@ footer{background:var(--ink);color:var(--mist-2);padding:44px 0 48px}
   .sheet{width:70%}
   .scene-note{max-width:62%;font-size:12px;padding:10px 12px}
 }
+
+/* Doula Ledger page */
+.ledger-shot{margin:0;border-radius:22px;background:var(--ink);padding:16px 16px 0;overflow:hidden;box-shadow:0 24px 48px rgba(14,18,21,.16)}
+.ledger-shot img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;object-position:top;border-radius:10px 10px 0 0}
+.ledger-shot figcaption{font-size:13px;color:#B9C0C6;padding:10px 4px 12px}
+.ledger-demo{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,4vw,56px);align-items:start}
+.ledger-notes{display:grid;gap:22px}
+.ledger-notes li{border-left:3px solid var(--ember);padding-left:18px;display:grid;gap:6px}
+.ledger-notes h3{font-family:var(--sans);font-size:19px;font-weight:600}
+.ledger-notes p{font-size:16px;color:var(--ink-2)}
+.ledger-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.ledger-grid h3{font-family:var(--sans);font-size:19px;font-weight:600}
+.ledger-grid p{font-size:16px;color:var(--ink-2)}
+.ledger-own{margin-top:28px;max-width:40em;color:var(--ink-2)}
+.ledger-cta-in{display:grid;grid-template-columns:minmax(0,1.2fr) auto;gap:32px;align-items:center}
+.ledger-cta .lede{max-width:34em}
+@media (max-width:900px){.ledger-demo,.ledger-cta-in{grid-template-columns:1fr}.ledger-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.ledger-grid{grid-template-columns:1fr}.ledger-shot{border-radius:18px;padding:12px 12px 0}}
+.ledger-hero{grid-template-columns:1fr}
+.ledger-hero .hero-intro{max-width:36em}
