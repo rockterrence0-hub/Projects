@@ -72,7 +72,7 @@
     </nav>
     <details class="menu">
       <summary aria-label="Open menu">Menu</summary>
-      <nav class="menu-panel" aria-label="Main">
+      <nav class="menu-panel" aria-label="Main menu">
         <a href="#about">About</a>
       <a href="#build">What I build</a>
         <a href="#work">Work</a>
@@ -144,7 +144,7 @@
       <h2 class="h2">Real software, shaped around the way you already work.</h2>
       <p class="lede">Every business has the file everyone is afraid to touch. It started as a quick list; now it holds your clients, your invoices and half your memory. Here’s what replaces it.</p>
     </div>
-    <div class="rail rail-4">
+    <div class="rail rail-4" tabindex="0" role="region" aria-label="Types of apps">
       <article class="card">
         <span class="ico"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#B8480B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17.5 14.5c2.2.3 3.6 1.7 4 4.5"/></svg></span>
         <h3>Client management</h3>
@@ -311,10 +311,10 @@
     </div>
     <form class="form" name="project" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field">
       <input type="hidden" name="form-name" value="project">
-      <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <p class="hp"><label>Leave this empty <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
       <div class="form-row">
-        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
-        <div class="field"><label for="f-business">Business <span class="opt">(optional)</span></label><input id="f-business" name="business" autocomplete="organization"></div>
+        <div class="field"><label for="f-name">Your name</label><input type="text" id="f-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="f-business">Business <span class="opt">(optional)</span></label><input type="text" id="f-business" name="business" autocomplete="organization"></div>
       </div>
       <div class="form-row">
         <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
@@ -327,9 +327,9 @@
   </div>
 </section>
 
+<a class="btn btn-dark mobile-cta hide" href="#contact">Start a project</a>
 </main>
 
-<a class="btn btn-dark mobile-cta hide" href="#contact">Start a project</a>
 
 <footer>
   <div class="wrap foot">
@@ -342,6 +342,5 @@
   </div>
 </footer>
 <script src="assets/site.js"></script>
-<script>document.querySelectorAll(".vid-toggle").forEach(function(b){var v=b.parentNode.querySelector("video");function s(){var p=v.paused;b.textContent=p?"Play":"Pause";b.setAttribute("aria-label",p?"Play video":"Pause video")}if(matchMedia("(prefers-reduced-motion: reduce)").matches){v.removeAttribute("autoplay");v.pause()}b.addEventListener("click",function(){v.paused?v.play():v.pause()});v.addEventListener("play",s);v.addEventListener("pause",s);s()})</script>
 </body>
 </html>

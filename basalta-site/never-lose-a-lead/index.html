@@ -63,7 +63,7 @@
     </nav>
     <details class="menu">
       <summary aria-label="Open menu">Menu</summary>
-      <nav class="menu-panel" aria-label="Main">
+      <nav class="menu-panel" aria-label="Main menu">
         <a href="../#build">Custom apps</a>
         <a href="#how">How it works</a>
         <a href="#faq">FAQ</a>
@@ -138,10 +138,10 @@
     </div>
     <form class="form" name="pilot" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field">
       <input type="hidden" name="form-name" value="pilot">
-      <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <p class="hp"><label>Leave this empty <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
       <div class="form-row">
-        <div class="field"><label for="p-name">Your name</label><input id="p-name" name="name" autocomplete="name" required></div>
-        <div class="field"><label for="p-business">Business name</label><input id="p-business" name="business" autocomplete="organization" required></div>
+        <div class="field"><label for="p-name">Your name</label><input type="text" id="p-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="p-business">Business name</label><input type="text" id="p-business" name="business" autocomplete="organization" required></div>
       </div>
       <div class="form-row">
         <div class="field"><label for="p-trade">Trade</label>
@@ -150,7 +150,7 @@
             <option>HVAC</option><option>Plumbing</option><option>Electrical</option><option>Garage doors</option><option>Other</option>
           </select>
         </div>
-        <div class="field"><label for="p-area">Where you work</label><input id="p-area" name="area" placeholder="e.g. Ajax, Whitby"></div>
+        <div class="field"><label for="p-area">Where you work</label><input type="text" id="p-area" name="area" placeholder="e.g. Ajax, Whitby"></div>
       </div>
       <div class="form-row">
         <div class="field"><label for="p-phone">Phone</label><input id="p-phone" name="phone" type="tel" autocomplete="tel" required></div>
@@ -162,9 +162,9 @@
   </div>
 </section>
 
+<a class="btn btn-dark mobile-cta hide" href="#pilot">Request a pilot</a>
 </main>
 
-<a class="btn btn-dark mobile-cta hide" href="#pilot">Request a pilot</a>
 
 <footer>
   <div class="wrap foot">

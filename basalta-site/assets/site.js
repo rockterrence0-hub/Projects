@@ -21,3 +21,15 @@
   });
   watched.forEach(function (el) { io.observe(el); });
 })();
+
+// Demo video Pause/Play button (WCAG 2.2.2); starts paused for reduced motion.
+(function () {
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.vid-toggle').forEach(function (b) {
+    var v = b.parentNode.querySelector('video');
+    function sync() { var p = v.paused; b.textContent = p ? 'Play' : 'Pause'; b.setAttribute('aria-label', p ? 'Play video' : 'Pause video'); }
+    if (reduce) { v.removeAttribute('autoplay'); v.pause(); }
+    b.addEventListener('click', function () { v.paused ? v.play() : v.pause(); });
+    v.addEventListener('play', sync); v.addEventListener('pause', sync); sync();
+  });
+})();
