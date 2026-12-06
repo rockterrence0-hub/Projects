@@ -306,6 +306,16 @@ footer{background:var(--ink);color:var(--mist-2);padding:44px 0 48px}
 @media (max-width:640px){.ledger-grid{grid-template-columns:1fr}.ledger-shot{border-radius:18px;padding:12px 12px 0}}
 .ledger-hero{grid-template-columns:1fr}
 .ledger-hero .hero-intro{max-width:36em}
+/* Doula Ledger page: product palette taken from its logo (2026-12-06). Header and footer keep Basalta colours. */
+main.dl{--bg:#FAF3EA;--surface:#FFFDF9;--line:#EADFD3;--ink:#2C3844;--ink-2:#4A5560;--muted:#5A6670;--ember:#A9553D;--ember-soft:#94462F;--ember-deep:#A9553D;background:var(--bg);color:var(--ink)}
+main.dl .btn-primary{color:#fff}
+main.dl .hero h1{text-wrap:balance}
+main.dl .ledger-notes li{border-left-color:#73917F}
+main.dl .dark :focus-visible{outline-color:#E8A48F}
+main.dl .ledger-hero{grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr)}
+.dl-logo{justify-self:end;width:min(100%,340px)}
+.dl-logo img{display:block;width:100%;height:auto}
+@media (max-width:900px){main.dl .ledger-hero{grid-template-columns:1fr}.dl-logo{width:200px;justify-self:start}}
 
 .vid-wrap{position:relative}
 .vid-toggle{position:absolute;right:26px;top:26px;font:600 12px/1 Inter,system-ui,sans-serif;color:#fff;background:rgba(14,18,21,.72);border:0;border-radius:999px;padding:7px 12px;cursor:pointer}
