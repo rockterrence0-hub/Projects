@@ -82,7 +82,7 @@
     <div class="head">
       <p class="kicker">Demo</p>
       <h2 class="h2">What a day looks like in the app.</h2>
-      <p class="hero-intro">This is the dashboard with demo data. The clients are called &ldquo;Demo&rdquo; on purpose: no real client information is ever shown on this page.</p>
+      <p class="hero-intro">A short tour of the app with made-up demo data. No real client information is ever shown on this page.</p>
     </div>
     <div class="ledger-demo">
       <ul class="clean ledger-notes">
@@ -91,7 +91,10 @@
         <li><h3>Money, at a glance</h3><p>Unpaid invoices and payments received are counted at the top, with overdue invoices listed by client, package and amount.</p></li>
       </ul>
       <figure class="ledger-shot ledger-shot-lg">
-        <img src="/assets/work/doula-ledger.jpg" alt="Doula Ledger dashboard with demo clients Nina Demo and Chloe Demo, an on-call window alert and one overdue invoice" width="1200" height="600" loading="lazy">
+        <video class="demo-video" autoplay muted loop playsinline preload="metadata" poster="/assets/work/doula-ledger-demo-poster.jpg" width="1200" height="750" aria-label="A 30-second tour of Doula Ledger with demo data: dashboard, clients, a client record, postpartum log, calendar, invoices and income analytics">
+          <source src="/assets/work/doula-ledger-demo.webm" type="video/webm">
+          <source src="/assets/work/doula-ledger-demo.mp4" type="video/mp4">
+        </video>
         <figcaption>Demo data only.</figcaption>
       </figure>
     </div>
@@ -142,5 +145,6 @@
   </div>
 </footer>
 <script src="/assets/site.js"></script>
+<script>if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.querySelectorAll("video.demo-video").forEach(function(v){v.removeAttribute("autoplay");v.pause()})</script>
 </body>
 </html>
