@@ -183,7 +183,7 @@
     </div>
     <div class="rail rail-2">
       <article class="card case">
-        <div class="case-art shot"><video class="demo-video" autoplay muted loop playsinline preload="metadata" poster="assets/work/doula-ledger-demo-poster.jpg" width="1200" height="750" aria-label="A short tour of Doula Ledger with demo data: dashboard, clients, calendar, invoices and income analytics"><source src="assets/work/doula-ledger-demo.webm" type="video/webm"><source src="assets/work/doula-ledger-demo.mp4" type="video/mp4"></video></div>
+        <div class="case-art shot vid-wrap"><video class="demo-video" autoplay muted loop playsinline preload="metadata" poster="assets/work/doula-ledger-demo-poster.jpg" width="1200" height="750" aria-label="A short tour of Doula Ledger with demo data: dashboard, clients, calendar, invoices and income analytics"><source src="assets/work/doula-ledger-demo.webm" type="video/webm"><source src="assets/work/doula-ledger-demo.mp4" type="video/mp4"></video><button type="button" class="vid-toggle" aria-label="Pause video">Pause</button></div>
         <div class="case-body">
           <p class="case-for">Built for Soulful Doulas, now a template</p>
           <h3>Doula Ledger</h3>
@@ -342,6 +342,6 @@
   </div>
 </footer>
 <script src="assets/site.js"></script>
-<script>if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.querySelectorAll("video.demo-video").forEach(function(v){v.removeAttribute("autoplay");v.pause()})</script>
+<script>document.querySelectorAll(".vid-toggle").forEach(function(b){var v=b.parentNode.querySelector("video");function s(){var p=v.paused;b.textContent=p?"Play":"Pause";b.setAttribute("aria-label",p?"Play video":"Pause video")}if(matchMedia("(prefers-reduced-motion: reduce)").matches){v.removeAttribute("autoplay");v.pause()}b.addEventListener("click",function(){v.paused?v.play():v.pause()});v.addEventListener("play",s);v.addEventListener("pause",s);s()})</script>
 </body>
 </html>

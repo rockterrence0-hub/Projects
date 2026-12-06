@@ -306,3 +306,10 @@ footer{background:var(--ink);color:var(--mist-2);padding:44px 0 48px}
 @media (max-width:640px){.ledger-grid{grid-template-columns:1fr}.ledger-shot{border-radius:18px;padding:12px 12px 0}}
 .ledger-hero{grid-template-columns:1fr}
 .ledger-hero .hero-intro{max-width:36em}
+
+.vid-wrap{position:relative}
+.vid-toggle{position:absolute;right:26px;top:26px;font:600 12px/1 Inter,system-ui,sans-serif;color:#fff;background:rgba(14,18,21,.72);border:0;border-radius:999px;padding:7px 12px;cursor:pointer}
+.vid-toggle:hover{background:rgba(14,18,21,.9)}
+.vid-toggle:focus-visible{outline:2px solid #FF8A3D;outline-offset:2px}
+.ledger-shot .vid-toggle{top:auto;bottom:9px;right:16px}
+.case-art .vid-toggle{top:auto;bottom:10px;right:28px}
