@@ -33,3 +33,116 @@
     v.addEventListener('play', sync); v.addEventListener('pause', sync); sync();
   });
 })();
+
+// Hero animation (storyboard A): play when the scene is on screen; Replay restarts it.
+(function () {
+  var scene = document.querySelector('.scene.intro');
+  if (!scene) return;
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var btn = document.querySelector('.replay');
+  if (reduce) return;
+  var timer;
+  function play() {
+    scene.classList.remove('go'); void scene.offsetWidth; scene.classList.add('go');
+    if (btn) { btn.hidden = true; clearTimeout(timer); timer = setTimeout(function () { btn.hidden = false; }, 14500); }
+  }
+  if (btn) btn.addEventListener('click', function () {
+    scene.classList.remove('intro'); void scene.offsetWidth; scene.classList.add('intro'); play();
+  });
+  if (!('IntersectionObserver' in window)) { play(); return; }
+  var io = new IntersectionObserver(function (en) {
+    if (en[0].isIntersecting) { io.disconnect(); play(); }
+  }, { threshold: 0.35 });
+  io.observe(scene);
+})();
+
+// Doula Ledger day in the life (storyboard B): autoplay with Pause/Play on wide screens, scroll-paced on phones.
+(function () {
+  var day = document.querySelector('[data-day]');
+  if (!day) return;
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var narrow = window.matchMedia('(max-width: 860px)');
+  var layers = day.querySelectorAll('.ds');
+  var steps = day.querySelectorAll('.day-steps button');
+  var clock = day.querySelector('.day-clock');
+  var cap = day.querySelector('.day-cap');
+  var toggle = day.querySelector('.day-toggle');
+  var endLink = day.querySelector('.day-end a');
+  var screen = day.querySelector('.dscreen');
+  var dur = [4, 4.5, 4, 4, 5, 5, 5, 4.5, 5, 2, 5];
+  var cur = -1, timer = null, playing = !reduce, visible = false;
+
+  // Scale the 390 px rebuilt screens to the phone's real width.
+  function fit() { day.style.setProperty('--k', (screen.clientWidth / 390).toFixed(4)); }
+  if ('ResizeObserver' in window) new ResizeObserver(fit).observe(screen); else fit();
+  layers.forEach(function (l) { l.style.setProperty('--o', l.dataset.o || '50% 50%'); });
+
+  function money(n, cents) { return '$' + n.toLocaleString('en-CA', cents ? { minimumFractionDigits: 2, maximumFractionDigits: 2 } : {}); }
+  function countUp(el) {
+    var a = +el.dataset.count, b = +el.dataset.to, cents = el.hasAttribute('data-money'), t0 = null;
+    if (reduce) { el.textContent = money(b, cents); return; }
+    el.textContent = money(a, cents);
+    setTimeout(function () {
+      requestAnimationFrame(function f(t) {
+        if (!t0) t0 = t; var p = Math.min(1, (t - t0) / 1100), e = 1 - Math.pow(1 - p, 3);
+        el.textContent = money(Math.round(a + (b - a) * e), cents);
+        if (p < 1) requestAnimationFrame(f);
+      });
+    }, 1200);
+  }
+
+  function show(i) {
+    if (i === cur) return;
+    var prev = cur; cur = i;
+    steps.forEach(function (b, k) { if (k === i) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); });
+    // phone: flip for the back (9), fade out for the end card (10)
+    day.classList.toggle('flip', i >= 9);
+    day.classList.toggle('end', i === 10);
+    if (endLink) endLink.tabIndex = i === 10 ? 0 : -1;
+    if (i === 0 && !reduce) { day.classList.remove('buzz'); void day.offsetWidth; day.classList.add('buzz'); }
+    if (i < 9) {
+      layers.forEach(function (l, k) { l.classList.remove('was'); if (k !== i) l.classList.remove('on', 'in'); });
+      if (prev >= 0 && prev < 9 && prev !== i) layers[prev].classList.add('was');
+      var L = layers[i];
+      L.classList.remove('on', 'in'); void L.offsetWidth;
+      L.classList.add('on'); if (!reduce && prev >= 0) L.classList.add('in');
+      L.querySelectorAll('[data-count]').forEach(countUp);
+    }
+    var t = steps[i].querySelector('.dt').textContent.trim();
+    if (clock.textContent !== t && t) { clock.textContent = t; if (!reduce) { clock.classList.remove('roll'); void clock.offsetWidth; clock.classList.add('roll'); } }
+    clock.style.visibility = t ? 'visible' : 'hidden';
+    var words = steps[i].querySelector('.dc').textContent.trim().split(/\s+/);
+    cap.innerHTML = '';
+    words.forEach(function (w, k) { var s = document.createElement('span'); s.className = 'w'; s.textContent = w; s.style.animationDelay = (reduce ? 0 : k * 0.07) + 's'; cap.appendChild(s); cap.appendChild(document.createTextNode(' ')); });
+  }
+
+  function schedule() {
+    clearTimeout(timer);
+    if (!playing || !visible || narrow.matches) return;
+    timer = setTimeout(function () { show((cur + 1) % layersCount()); schedule(); }, dur[cur] * 1000);
+  }
+  function layersCount() { return steps.length; }
+  function setPlaying(p) {
+    playing = p;
+    toggle.textContent = p ? 'Pause' : 'Play';
+    toggle.setAttribute('aria-label', p ? 'Pause the demo' : 'Play the demo');
+    schedule();
+  }
+  toggle.addEventListener('click', function () { setPlaying(!playing); });
+  steps.forEach(function (b, k) {
+    b.addEventListener('click', function () { show(k); schedule(); });
+  });
+
+  show(0);
+  if (reduce) setPlaying(false);
+
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (en) { visible = en[0].isIntersecting; schedule(); }, { threshold: 0.4 }).observe(day.querySelector('.day-stage'));
+    // Phones: the step in the middle of the screen drives the phone.
+    var so = new IntersectionObserver(function (en) {
+      if (!narrow.matches) return;
+      en.forEach(function (e) { if (e.isIntersecting) show([].indexOf.call(steps, e.target.querySelector('button'))); });
+    }, { rootMargin: '-74% 0px -8% 0px' });
+    day.querySelectorAll('.day-steps li').forEach(function (li) { so.observe(li); });
+  } else { visible = true; schedule(); }
+})();
