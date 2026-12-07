@@ -401,9 +401,9 @@ main.dl .ledger-hero{grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr)}
 .dface{background:#16191C;padding:calc(var(--ph)*.012);box-shadow:0 0 0 1px #3A444D,0 30px 60px rgba(44,56,68,.28)}
 .dscreen{position:relative;width:100%;height:100%;border-radius:calc(var(--ph)*.064);overflow:hidden;background:#F6F6F6}
 .disl{position:absolute;top:calc(var(--ph)*.026);left:50%;width:30%;height:calc(var(--ph)*.03);margin-left:-15%;border-radius:99px;background:#000;z-index:9}
-.dback{transform:rotateY(180deg);background:linear-gradient(160deg,#2A333B,#14181B);box-shadow:0 0 0 1px #3A444D,0 30px 60px rgba(44,56,68,.28)}
-.dcam{position:absolute;left:7%;top:4%;width:42%;aspect-ratio:1;border-radius:22%;background:#232B32;box-shadow:inset 0 0 0 1px #3A4650}
-.dcam i{position:absolute;width:40%;aspect-ratio:1;border-radius:50%;background:#0B0E10;box-shadow:0 0 0 3px #3A4650}
+.dback{transform:rotateY(180deg);background:linear-gradient(160deg,#C2602E,#8A3A17 60%,#6E2C10);box-shadow:0 0 0 1px #3A444D,0 30px 60px rgba(44,56,68,.28)}
+.dcam{position:absolute;left:7%;top:4%;width:42%;aspect-ratio:1;border-radius:22%;background:#9E4520;box-shadow:inset 0 0 0 1px #C9703F}
+.dcam i{position:absolute;width:40%;aspect-ratio:1;border-radius:50%;background:#0B0E10;box-shadow:0 0 0 3px #B85A2A}
 .dcam i:nth-child(1){left:8%;top:8%}.dcam i:nth-child(2){left:52%;top:30%}.dcam i:nth-child(3){left:8%;top:52%}
 .dback img{position:absolute;left:50%;top:44%;width:34%;margin-left:-17%;filter:invert(1) brightness(1.6);opacity:.85}
 .day.flip .dphone{transform:rotateY(180deg)}
@@ -415,7 +415,7 @@ main.dl .ledger-hero{grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr)}
 .shot{display:block;width:100%;height:auto}
 /* lock screen */
 .ds-lock{background:#2C3844;color:#fff}
-.lock-wall{position:absolute;left:-30%;top:22%;width:160%;opacity:.1;filter:invert(1)}
+.lock-wall{position:absolute;left:50%;top:50%;width:110%;translate:-50% -50%;opacity:.1;filter:invert(1)}
 .lock-time{position:absolute;top:11%;width:100%;text-align:center;font:200 calc(var(--ph)*.1)/1 var(--sans);letter-spacing:-.02em}
 .lock-date{position:absolute;top:23%;width:100%;text-align:center;font-size:calc(var(--ph)*.024);color:#C9D1D8}
 .lock-note{position:absolute;left:5%;right:5%;top:34%;background:rgba(250,243,234,.96);color:#2C3844;border-radius:calc(var(--ph)*.03);padding:calc(var(--ph)*.02);display:grid;gap:2px;font-size:calc(var(--ph)*.022);line-height:1.35}
