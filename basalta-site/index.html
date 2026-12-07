@@ -91,7 +91,7 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <h1>Retire the spreadsheet.</h1>
+      <h1>Retire the <span class="u">spreadsheet.</span></h1>
       <p class="hero-intro">I turn the spreadsheets, notebooks and sticky notes your business runs on, or the idea you haven’t built yet, into a secure app that works on your phone. Fixed price, quoted before I build.</p>
       <div class="btn-row" data-hide-cta>
         <a class="btn btn-primary" href="#contact">Start a project</a>
@@ -103,35 +103,41 @@
       </div>
     </div>
 
-    <div class="scene" aria-hidden="true">
+    <div class="scene-wrap">
+    <div class="scene intro" aria-hidden="true">
+      <svg class="cursor" viewBox="0 0 16 22" focusable="false"><path d="M1 1v17l5-4 3 7 3-1-3-7h6z" fill="#fff" stroke="#0E1215" stroke-width="1.2"/></svg>
       <svg class="bulb" viewBox="0 0 64 64" focusable="false"><path d="M32 6c-10.5 0-18 7.6-18 17 0 6.2 3 10.6 6.4 14 2 2 3 4 3 6.5V45h17.2v-2.5c0-2.5 1-4.5 3-6.5C47 33.600 50 29.200 50 23 50 13.600 42.500 6 32 6z" fill="#FF8A3D"/><path d="M23 49h18v4.500c0 1.900-1.500 3.500-3.500 3.500h-11c-2 0-3.500-1.600-3.500-3.500V49z" fill="#0E1215"/><path d="M26 24c0-3.500 2.500-6 6-6" stroke="#FFE7D6" stroke-width="3" stroke-linecap="round" fill="none"/></svg>
       <div class="sheet">
         <div class="sheet-bar">Clients_FINAL_v7(2).xlsx</div>
         <div class="sheet-grid">
           <div class="cell hd">A</div><div class="cell hd">B</div><div class="cell hd">C</div><div class="cell hd">D</div>
-          <div class="cell">Maya</div><div class="cell">yes</div><div class="cell">3rd</div><div class="cell">call back</div>
-          <div class="cell">Priya</div><div class="cell warn">??</div><div class="cell err">#REF!</div><div class="cell">see notebook</div>
-          <div class="cell">Jordan</div><div class="cell">no</div><div class="cell">12th</div><div class="cell warn">sent?</div>
-          <div class="cell">Sam</div><div class="cell">yes</div><div class="cell"> </div><div class="cell">paid cash</div>
-          <div class="cell">Dana</div><div class="cell warn">??</div><div class="cell">1st</div><div class="cell">invoice #?</div>
-          <div class="cell">Lee</div><div class="cell">yes</div><div class="cell"> </div><div class="cell"> </div>
+          <div class="cell n">Maya</div><div class="cell">yes</div><div class="cell">3rd</div><div class="cell">call back</div>
+          <div class="cell n">Priya</div><div class="cell warn">??</div><div class="cell err">#REF!</div><div class="cell">see notebook</div>
+          <div class="cell n">Jordan</div><div class="cell">no</div><div class="cell">12th</div><div class="cell warn">sent?</div>
+          <div class="cell n">Sam</div><div class="cell">yes</div><div class="cell"> </div><div class="cell">paid cash</div>
+          <div class="cell n">Dana</div><div class="cell warn">??</div><div class="cell">1st</div><div class="cell">invoice #?</div>
+          <div class="cell n">Lee</div><div class="cell">yes</div><div class="cell"> </div><div class="cell"> </div>
         </div>
       </div>
       <div class="phone">
         <div class="screen">
+          <div class="boot"><img src="assets/brand/basalta-mark-on-dark.svg" alt="" width="64" height="64"></div>
           <div class="screen-title">Clients</div>
           <div class="chips"><span class="chip on">All</span><span class="chip">Active</span><span class="chip">Invoice due</span></div>
           <div class="rows">
             <div class="row"><span class="av">M</span><span class="nm">Maya</span><span class="tag t-ok">Active</span></div>
-            <div class="row"><span class="av">P</span><span class="nm">Priya</span><span class="tag t-due">Invoice sent</span></div>
+            <div class="row"><span class="av">P</span><span class="nm">Priya</span><span class="ripple"></span><span class="tick">&#10003;</span><span class="tag t-due roll"><span class="ra">Invoice sent</span><span class="rb">Paid</span></span></div>
             <div class="row"><span class="av">J</span><span class="nm">Jordan</span><span class="tag t-ok">Paid</span></div>
             <div class="row"><span class="av">S</span><span class="nm">Sam</span><span class="tag t-new">Intake</span></div>
           </div>
           <div class="add">+ New client</div>
         </div>
+        <img class="chin" src="assets/brand/basalta-mark-on-dark.svg" alt="" width="12" height="12">
       </div>
-      <div class="sticky">call Dana re invoice (again)</div>
+      <div class="sticky"><span class="hw">call Dana re invoice (again)</span></div>
       <div class="scene-note"><b>Now automatic</b>Reminder sent. Dana’s invoice is due Friday.</div>
+    </div>
+    <button type="button" class="replay" hidden>Replay</button>
     </div>
   </div>
 </section>
@@ -181,7 +187,7 @@
     </div>
     <div class="rail rail-2">
       <article class="card case">
-        <div class="case-art shot vid-wrap"><video class="demo-video" autoplay muted loop playsinline preload="metadata" poster="assets/work/doula-ledger-demo-poster.jpg" width="1200" height="750" aria-label="A short tour of Doula Ledger with demo data: dashboard, clients, calendar, invoices and income analytics"><source src="assets/work/doula-ledger-demo.webm" type="video/webm"><source src="assets/work/doula-ledger-demo.mp4" type="video/mp4"></video><button type="button" class="vid-toggle" aria-label="Pause video">Pause</button></div>
+        <div class="case-art phones" role="img" aria-label="Doula Ledger on three phones with demo data: the dashboard with an on-call alert, a client record and the practice calendar"><span class="mini"><img src="assets/work/day/oncall.jpg" alt="" width="780" height="1688" loading="lazy"></span><span class="mini mid"><img src="assets/work/day/sofia.jpg" alt="" width="780" height="1688" loading="lazy"></span><span class="mini"><img src="assets/work/day/calendar.jpg" alt="" width="780" height="1688" loading="lazy"></span></div>
         <div class="case-body">
           <p class="case-for">Built for Soulful Doulas, now a template</p>
           <h3>Doula Ledger</h3>
