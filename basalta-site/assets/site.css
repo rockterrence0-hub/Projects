@@ -590,8 +590,8 @@ main.lt .hero h1{text-wrap:balance;font-size:clamp(42px,6vw,80px)}
 .lt-table thead th:last-child{background:var(--lt);color:#fff}
 .lt-table tbody th{font-weight:600;width:32%}
 .lt-table td{color:var(--ink-2)}
-.lt-who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:clamp(40px,5vw,64px)}
-.lt-who li{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;align-content:start;gap:6px}
+ul.lt-who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:clamp(40px,5vw,64px)}
+ul.lt-who li{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;display:grid;align-content:start;gap:6px}
 .alt .lt-who li{background:var(--bg)}
 .lt-who h3{font-family:var(--sans);font-size:17px;font-weight:600}
 .lt-who p{font-size:15px;color:var(--ink-2)}
@@ -603,7 +603,10 @@ main.lt .hero h1{text-wrap:balance;font-size:clamp(42px,6vw,80px)}
 .lt-trust p{font-size:16px;color:var(--ink-2)}
 .lt-legal{font-size:14px;color:var(--muted);margin-top:28px}
 .lang-link{font-weight:600}
-@media (max-width:1040px){.lt-tools{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}.lt-who{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:1040px){.lt-tools{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}ul.lt-who{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:900px){.lt-org,.lt-promise{grid-template-columns:1fr}.lt-phone{width:min(100%,300px)}}
-@media (max-width:640px){.lt-paths,.lt-tools,.lt-who{grid-template-columns:1fr}.lt-table{font-size:14px}.lt-table th,.lt-table td{padding:12px 10px}}
+@media (max-width:640px){.lt-paths,.lt-tools,ul.lt-who{grid-template-columns:1fr}.lt-table{font-size:14px}.lt-table th,.lt-table td{padding:12px 10px}}
 main.lt:lang(fr) .hero h1{font-size:clamp(40px,5vw,68px)}
+main.lt .btn-primary{background:var(--lt);color:#fff}
+main.lt .btn-primary:hover{background:var(--lt-deep)}
+main.lt:lang(fr) .hero h1{font-size:clamp(38px,4.6vw,62px)}
