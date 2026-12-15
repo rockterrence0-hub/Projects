@@ -4,3 +4,8 @@ https://doulaledger.com/  /doula-ledger/  200!
 https://www.doulaledger.com/  /doula-ledger/  200!
 https://doulaledger.ca/  /doula-ledger/  200!
 https://www.doulaledger.ca/  /doula-ledger/  200!
+
+# Lantern: the "open the app" buttons on /lantern/ and /lantern/fr/ go to /lantern/app/.
+# Until the Glide app is published, /lantern/app/ shows a short "opens December 21" page.
+# Once it is published, remove the leading "# " on the next line and put in the app's public URL.
+# /lantern/app  https://APP-PUBLIC-URL  302!
