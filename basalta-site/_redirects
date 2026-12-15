@@ -5,7 +5,7 @@ https://www.doulaledger.com/  /doula-ledger/  200!
 https://doulaledger.ca/  /doula-ledger/  200!
 https://www.doulaledger.ca/  /doula-ledger/  200!
 
-# Lantern: the "open the app" buttons on /lantern/ and /lantern/fr/ go to /lantern/app/.
-# Until the Glide app is published, /lantern/app/ shows a short "opens December 21" page.
-# Once the app is published, remove the leading "# " on the next line.
-# /lantern/app  https://lantern.glideos.app  302!
+# Lantern: the "open the app" buttons on /lantern/ and /lantern/fr/ go to /lantern/app/,
+# which forwards to the public app (published 2026-12-15). If the app is ever taken down,
+# put "# " in front of the next line and /lantern/app/ shows its short holding page again.
+/lantern/app  https://lantern.glideos.app  302!
