@@ -73,39 +73,65 @@
 
 <main id="main" class="lt">
 
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
+<section class="lt-night" id="top">
+  <div class="lt-stars" aria-hidden="true"></div>
+  <div class="wrap lt-hero">
+    <div class="lt-hero-copy">
       <p class="kicker">Lantern, by Basalta · Free, in English and French</p>
-      <h1>Lost your job in Ontario? Start with the letter.</h1>
-      <p class="hero-intro">Lantern explains your termination letter in plain language, shows the legal minimum you may be owed, and lists what to do in your first 30 days. It’s free for you, for good.</p>
+      <h1>Lost your job in Ontario? Start with <span class="lt-u">the letter.</span></h1>
+      <p class="hero-intro">The day you get a termination letter can feel like the lights went out. Lantern explains it in plain language, shows the legal minimum you may be owed, and lists what to do in your first 30 days. Free for you, for good.</p>
       <div class="lt-paths" data-hide-cta>
-        <a class="lt-path me" href="/lantern/app/"><b>I lost my job</b><span>Open Lantern, free. Works on your phone.</span></a>
+        <a class="lt-path me" href="/lantern/app/"><b>I lost my job</b><span>Open Lantern, free. Works on your phone. No sign-up.</span></a>
         <a class="lt-path org" href="#orgs"><b>For organizations</b><span>Clinics, unions, Employment Ontario centres and settlement agencies.</span></a>
       </div>
       <p class="lt-free">No ads. No selling your data. No law firm behind it.</p>
     </div>
-    <div class="lt-phone" role="img" aria-label="Lantern's start screen on a phone: Something just happened. Start here. Explain my letter, What am I owed?, Your first 30 days, Words in your letter.">
-      <div class="lt-screen" aria-hidden="true">
-        <div class="lt-top"><b>Lantern</b><span class="lt-lang"><i class="on">EN</i><i>FR</i></span></div>
-        <h2>Something just happened. Start here.</h2>
-        <p>Pick where you are. Your lists and numbers are saved only on this phone.</p>
-        <div class="lt-row"><i>1</i><div><b>Explain my letter</b><span>Take a photo or paste it, and get it in plain language. Not saved.</span></div></div>
-        <div class="lt-row"><i>$</i><div><b>What am I owed?</b><span>The legal minimum notice and severance in Ontario.</span></div></div>
-        <div class="lt-row"><i>30</i><div><b>Your first 30 days</b><span>A short checklist, in the order things come due.</span></div></div>
-        <div class="lt-row"><i>Aa</i><div><b>Words in your letter</b><span>Confusing words, explained in plain language.</span></div></div>
+    <div class="lt-stage">
+      <div class="lt-scene intro" role="img" aria-label="A lantern lights up a termination letter in the dark, and three confusing phrases are explained in plain words. Working notice: you keep working, and are paid, until your last day. A release: a paper saying you won’t ask for more or sue later. Sign and return by Friday: you can ask for more time and get free advice first.">
+        <div class="lt-pool" aria-hidden="true"></div>
+        <div class="lt-letter" aria-hidden="true">
+          <p class="lt-lh">Notice of termination</p>
+          <i class="ln w9"></i><i class="ln w7"></i>
+          <p class="lt-lp">You will receive eight weeks of <span class="j j1">working notice</span>.</p>
+          <i class="ln w8"></i>
+          <p class="lt-lp">Your package requires a signed <span class="j j2">full and final release</span>.</p>
+          <i class="ln w6"></i>
+          <p class="lt-lp"><span class="j j3">Please sign and return by Friday</span>.</p>
+          <i class="ln w4 sig"></i>
+        </div>
+        <p class="lt-note n1" aria-hidden="true"><b>Working notice</b>You keep working, and are paid, until your last day.</p>
+        <p class="lt-note n2" aria-hidden="true"><b>Release</b>A paper saying you won’t ask for more or sue later.</p>
+        <p class="lt-note n3" aria-hidden="true"><b>A deadline</b>You can ask for more time and get free advice first.</p>
+        <svg class="lt-lamp" viewBox="0 0 120 190" aria-hidden="true" focusable="false">
+        <defs>
+          <radialGradient id="lt-flame" cx="50%" cy="62%" r="55%"><stop offset="0" stop-color="#FFF6DF"/><stop offset=".45" stop-color="#FFD089"/><stop offset="1" stop-color="#E09A3A"/></radialGradient>
+          <radialGradient id="lt-glass" cx="50%" cy="58%" r="60%"><stop offset="0" stop-color="#FFD9A0" stop-opacity=".75"/><stop offset="1" stop-color="#E09A3A" stop-opacity=".08"/></radialGradient>
+        </defs>
+        <path class="lt-hook" d="M60 2v14" />
+        <circle class="lt-ring" cx="60" cy="24" r="9" />
+        <path class="lt-cap" d="M34 48 L46 34 H74 L86 48 Z" />
+        <rect class="lt-glassbg" x="36" y="50" width="48" height="96" rx="6" />
+        <g class="lt-flamewrap"><path class="lt-flame" d="M60 74 C68 88 72 98 72 108 C72 117 66 124 60 124 C54 124 48 117 48 108 C48 98 52 88 60 74 Z" /></g>
+        <rect class="lt-frame" x="36" y="50" width="48" height="96" rx="6" />
+        <path class="lt-bars" d="M52 50v96 M68 50v96" />
+        <path class="lt-base" d="M30 148 H90 L84 162 H36 Z" />
+      </svg>
       </div>
+      <button class="lt-replay" type="button" hidden>Replay</button>
     </div>
   </div>
 </section>
+<div class="lt-dawn" aria-hidden="true"></div>
 
-<section class="section alt" id="start">
+<section class="section lt-day" id="start">
   <div class="wrap">
-    <div class="head">
+    <div class="lt-start">
+    <div class="lt-start-copy">
+    <div class="head rv">
       <h2 class="h2">The day you get the letter, you have questions. Lantern helps you sort them out.</h2>
       <p class="lede">Termination letters use words like <em>working notice</em>, <em>release</em> and <em>severance</em>, and some ask you to sign within a few days. Lantern helps you understand what you were handed before you decide anything.</p>
     </div>
-    <ol class="clean lt-tools">
+    <ol class="clean lt-tools rv">
       <li><h3>Explain my letter</h3><p>Take a photo of each page, or paste the text. Lantern explains it in plain language and points out deadlines, anything you’re asked to sign, and questions to bring to a legal clinic.</p></li>
       <li><h3>What am I owed?</h3><p>A calculator for the legal minimum notice and severance under Ontario’s <em>Employment Standards Act</em>. You check each number yourself.</p></li>
       <li><h3>Your first 30 days</h3><p>A short checklist in the order things come due: asking for more time before you sign, applying for EI, your bills, your landlord or lender, and free legal advice.</p></li>
@@ -114,21 +140,36 @@
     <div class="btn-row" style="margin-top:36px">
       <a class="btn btn-primary" href="/lantern/app/">Open Lantern, free</a>
     </div>
-    <div class="lt-help">
+    </div>
+    <div class="lt-phone rv" role="img" aria-label="Lantern on a phone: Something just happened. Start here. Explain my letter. Free, in English and French. No sign-up.">
+        <div class="lt-screen" aria-hidden="true">
+          <div class="lt-top"><span class="lt-brand"><svg viewBox="0 0 32 32" width="22" height="22"><rect width="32" height="32" rx="9" fill="#0E7490"/><path d="M12.5 8.5h7M16 6v2.5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" fill="none"/><path d="M11 11.5h10l-1 11h-8z" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" fill="none"/><ellipse cx="16" cy="17" rx="2.4" ry="3.2" fill="#F0B35A"/><path d="M10 25h12" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>Lantern</span><span class="lt-lang"><i class="on">EN</i><i>FR</i></span></div>
+          <div class="lt-apphero">
+            <h2>Something just happened. Start here.</h2>
+            <p>Lantern lights the way, one step at a time.</p>
+            <div class="lt-appcta"><i></i><div><b>Explain my letter</b><span>Take a photo or paste it in.</span></div></div>
+            <p class="lt-appfree">Free, in English and French. No sign-up.</p>
+          </div>
+          <p class="lt-appsec">Understand your letter</p>
+          <div class="lt-appcards"><div><i></i><b>What the letter means</b></div><div><i></i><b>What am I owed?</b></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="lt-help rv">
       <p><strong>Lantern gives legal information, not legal advice.</strong> It won’t tell you what you’re owed in your own case or whether to sign. For that, talk to an employment lawyer or a community legal clinic. If you worked for a federally regulated employer, such as a bank, airline or telecom company, different rules apply (the <em>Canada Labour Code</em>).</p>
       <p><a href="https://www.legalaid.on.ca/legal-clinics/">Find a free community legal clinic (Legal Aid Ontario)</a></p>
     </div>
   </div>
 </section>
 
-<section class="section dark" id="privacy">
+<section class="section lt-teal" id="privacy">
   <div class="wrap">
     <div class="head">
       <h2 class="h2">Your letter is yours. We built Lantern so it stays that way.</h2>
     </div>
-    <ul class="clean lt-promise">
+    <ul class="clean lt-promise rv">
       <li><h3>Photos stay on your phone</h3><p>Pictures of your letter are read on your phone and never uploaded.</p></li>
-      <li><h3>Nothing kept about you</h3><p>To explain your letter, its text is sent to the AI. Lantern doesn’t store it. Anything you save stays on your phone, with a “Clear everything” button.</p></li>
+      <li><h3>Nothing kept about you</h3><p>Only the words you choose are sent to be explained, and Lantern doesn’t keep them. Anything you save stays on your phone, with a “Clear everything” button.</p></li>
       <li><h3>No strings attached</h3><p>No ads, no selling data, no law firm referrals. Free for individuals, for good. Organizations that use Lantern never see your information.</p></li>
     </ul>
   </div>

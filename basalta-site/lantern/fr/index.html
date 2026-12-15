@@ -73,39 +73,65 @@
 
 <main id="main" class="lt">
 
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
+<section class="lt-night" id="top">
+  <div class="lt-stars" aria-hidden="true"></div>
+  <div class="wrap lt-hero">
+    <div class="lt-hero-copy">
       <p class="kicker">Lantern, par Basalta · Gratuit, en français et en anglais</p>
-      <h1>Vous avez perdu votre emploi en Ontario? Commencez par la lettre.</h1>
-      <p class="hero-intro">Lantern explique votre lettre de licenciement en mots simples, montre le minimum prévu par la loi qui pourrait vous être dû, et vous dit quoi faire pendant vos 30 premiers jours. C’est gratuit pour vous, pour toujours.</p>
+      <h1>Vous avez perdu votre emploi en Ontario? Commencez par <span class="lt-u">la lettre.</span></h1>
+      <p class="hero-intro">Le jour où l’on reçoit une lettre de licenciement, on peut avoir l’impression que la lumière s’est éteinte. Lantern l’explique en mots simples, montre le minimum prévu par la loi qui pourrait vous être dû, et vous dit quoi faire pendant vos 30 premiers jours. Gratuit pour vous, pour toujours.</p>
       <div class="lt-paths" data-hide-cta>
-        <a class="lt-path me" href="/lantern/app/"><b>J’ai perdu mon emploi</b><span>Ouvrir Lantern, gratuitement. Fonctionne sur votre téléphone.</span></a>
+        <a class="lt-path me" href="/lantern/app/"><b>J’ai perdu mon emploi</b><span>Ouvrir Lantern, gratuitement. Sur votre téléphone. Sans inscription.</span></a>
         <a class="lt-path org" href="#organismes"><b>Pour les organismes</b><span>Cliniques, syndicats, centres d’Emploi Ontario et organismes d’établissement.</span></a>
       </div>
       <p class="lt-free">Pas de publicité. Aucune vente de vos données. Aucun cabinet d’avocats derrière.</p>
     </div>
-    <div class="lt-phone" role="img" aria-label="L’écran d’accueil de Lantern sur un téléphone : Quelque chose vient d’arriver. Commencez ici. Expliquer ma lettre, Qu’est-ce qui m’est dû?, Vos 30 premiers jours, Les mots de votre lettre.">
-      <div class="lt-screen" aria-hidden="true">
-        <div class="lt-top"><b>Lantern</b><span class="lt-lang"><i>EN</i><i class="on">FR</i></span></div>
-        <h2>Quelque chose vient d’arriver. Commencez ici.</h2>
-        <p>Choisissez où vous en êtes. Vos listes et vos nombres sont enregistrés seulement sur ce téléphone.</p>
-        <div class="lt-row"><i>1</i><div><b>Expliquer ma lettre</b><span>Photographiez ou collez votre lettre et obtenez-la en mots simples. Rien n’est enregistré.</span></div></div>
-        <div class="lt-row"><i>$</i><div><b>Qu’est-ce qui m’est dû?</b><span>Le préavis et l’indemnité minimums en Ontario.</span></div></div>
-        <div class="lt-row"><i>30</i><div><b>Vos 30 premiers jours</b><span>Une courte liste, dans l’ordre où les choses arrivent.</span></div></div>
-        <div class="lt-row"><i>Aa</i><div><b>Les mots de votre lettre</b><span>Les mots difficiles, expliqués simplement.</span></div></div>
+    <div class="lt-stage">
+      <div class="lt-scene intro" role="img" aria-label="Une lanterne éclaire une lettre de licenciement dans le noir, et trois expressions difficiles sont expliquées en mots simples. Préavis travaillé : vous continuez de travailler, et d’être payé, jusqu’à votre dernier jour. Une quittance : un papier où vous dites que vous ne demanderez rien de plus et ne poursuivrez pas. Signer et retourner d’ici vendredi : vous pouvez demander plus de temps et obtenir des conseils gratuits d’abord.">
+        <div class="lt-pool" aria-hidden="true"></div>
+        <div class="lt-letter" aria-hidden="true">
+          <p class="lt-lh">Avis de licenciement</p>
+          <i class="ln w9"></i><i class="ln w7"></i>
+          <p class="lt-lp">Vous recevrez un <span class="j j1">préavis travaillé</span> de huit semaines.</p>
+          <i class="ln w8"></i>
+          <p class="lt-lp">Votre offre exige une <span class="j j2">quittance complète et finale</span> signée.</p>
+          <i class="ln w6"></i>
+          <p class="lt-lp"><span class="j j3">Veuillez signer et retourner d’ici vendredi</span>.</p>
+          <i class="ln w4 sig"></i>
+        </div>
+        <p class="lt-note n1" aria-hidden="true"><b>Préavis travaillé</b>Vous continuez de travailler, et d’être payé, jusqu’à votre dernier jour.</p>
+        <p class="lt-note n2" aria-hidden="true"><b>Quittance</b>Un papier où vous dites que vous ne demanderez rien de plus et ne poursuivrez pas.</p>
+        <p class="lt-note n3" aria-hidden="true"><b>Un délai</b>Vous pouvez demander plus de temps et obtenir des conseils gratuits d’abord.</p>
+        <svg class="lt-lamp" viewBox="0 0 120 190" aria-hidden="true" focusable="false">
+        <defs>
+          <radialGradient id="lt-flame" cx="50%" cy="62%" r="55%"><stop offset="0" stop-color="#FFF6DF"/><stop offset=".45" stop-color="#FFD089"/><stop offset="1" stop-color="#E09A3A"/></radialGradient>
+          <radialGradient id="lt-glass" cx="50%" cy="58%" r="60%"><stop offset="0" stop-color="#FFD9A0" stop-opacity=".75"/><stop offset="1" stop-color="#E09A3A" stop-opacity=".08"/></radialGradient>
+        </defs>
+        <path class="lt-hook" d="M60 2v14" />
+        <circle class="lt-ring" cx="60" cy="24" r="9" />
+        <path class="lt-cap" d="M34 48 L46 34 H74 L86 48 Z" />
+        <rect class="lt-glassbg" x="36" y="50" width="48" height="96" rx="6" />
+        <g class="lt-flamewrap"><path class="lt-flame" d="M60 74 C68 88 72 98 72 108 C72 117 66 124 60 124 C54 124 48 117 48 108 C48 98 52 88 60 74 Z" /></g>
+        <rect class="lt-frame" x="36" y="50" width="48" height="96" rx="6" />
+        <path class="lt-bars" d="M52 50v96 M68 50v96" />
+        <path class="lt-base" d="M30 148 H90 L84 162 H36 Z" />
+      </svg>
       </div>
+      <button class="lt-replay" type="button" hidden>Rejouer</button>
     </div>
   </div>
 </section>
+<div class="lt-dawn" aria-hidden="true"></div>
 
-<section class="section alt" id="commencer">
+<section class="section lt-day" id="commencer">
   <div class="wrap">
-    <div class="head">
+    <div class="lt-start">
+    <div class="lt-start-copy">
+    <div class="head rv">
       <h2 class="h2">Le jour où vous recevez la lettre, vous avez des questions. Lantern vous aide à y voir clair.</h2>
       <p class="lede">Les lettres de licenciement emploient des mots comme <em>préavis travaillé</em>, <em>quittance</em> et <em>indemnité de cessation d’emploi</em>, et certaines vous demandent de signer en quelques jours. Lantern vous aide à comprendre ce qu’on vous a remis avant de prendre une décision.</p>
     </div>
-    <ol class="clean lt-tools">
+    <ol class="clean lt-tools rv">
       <li><h3>Expliquer ma lettre</h3><p>Photographiez chaque page ou collez le texte. Lantern l’explique en mots simples et signale les délais, ce qu’on vous demande de signer et les questions à poser à une clinique juridique.</p></li>
       <li><h3>Qu’est-ce qui m’est dû?</h3><p>Un calculateur du préavis et de l’indemnité de cessation d’emploi minimums prévus par la <em>Loi de 2000 sur les normes d’emploi</em> de l’Ontario. Vous vérifiez vous-même chaque montant.</p></li>
       <li><h3>Vos 30 premiers jours</h3><p>Une courte liste, dans l’ordre où les choses arrivent : demander plus de temps avant de signer, faire une demande d’assurance-emploi, vos factures, votre locateur ou votre prêteur, et des conseils juridiques gratuits.</p></li>
@@ -114,21 +140,36 @@
     <div class="btn-row" style="margin-top:36px">
       <a class="btn btn-primary" href="/lantern/app/">Ouvrir Lantern, gratuitement</a>
     </div>
-    <div class="lt-help">
+    </div>
+    <div class="lt-phone rv" role="img" aria-label="Lantern sur un téléphone : Quelque chose vient d’arriver. Commencez ici. Expliquer ma lettre. Gratuit, en français et en anglais. Sans inscription.">
+        <div class="lt-screen" aria-hidden="true">
+          <div class="lt-top"><span class="lt-brand"><svg viewBox="0 0 32 32" width="22" height="22"><rect width="32" height="32" rx="9" fill="#0E7490"/><path d="M12.5 8.5h7M16 6v2.5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" fill="none"/><path d="M11 11.5h10l-1 11h-8z" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" fill="none"/><ellipse cx="16" cy="17" rx="2.4" ry="3.2" fill="#F0B35A"/><path d="M10 25h12" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></svg>Lantern</span><span class="lt-lang"><i>EN</i><i class="on">FR</i></span></div>
+          <div class="lt-apphero">
+            <h2>Quelque chose vient d’arriver. Commencez ici.</h2>
+            <p>Lantern éclaire le chemin, une étape à la fois.</p>
+            <div class="lt-appcta"><i></i><div><b>Expliquer ma lettre</b><span>Photographiez-la ou collez-la.</span></div></div>
+            <p class="lt-appfree">Gratuit, en français et en anglais. Sans inscription.</p>
+          </div>
+          <p class="lt-appsec">Comprendre votre lettre</p>
+          <div class="lt-appcards"><div><i></i><b>Ce que veut dire la lettre</b></div><div><i></i><b>Qu’est-ce qui m’est dû?</b></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="lt-help rv">
       <p><strong>Lantern donne des renseignements juridiques, pas des conseils juridiques.</strong> L’application ne vous dira pas ce qui vous est dû dans votre cas, ni si vous devez signer. Pour cela, parlez à un avocat en droit du travail ou à une clinique juridique communautaire. Si vous travailliez pour un employeur sous réglementation fédérale, comme une banque, une compagnie aérienne ou une entreprise de télécommunications, d’autres règles s’appliquent (le <em>Code canadien du travail</em>).</p>
       <p><a href="https://www.legalaid.on.ca/legal-clinics/">Trouver une clinique juridique communautaire gratuite (Aide juridique Ontario)</a></p>
     </div>
   </div>
 </section>
 
-<section class="section dark" id="confidentialite">
+<section class="section lt-teal" id="confidentialite">
   <div class="wrap">
     <div class="head">
       <h2 class="h2">Votre lettre vous appartient. Lantern est conçu pour qu’il en soit ainsi.</h2>
     </div>
-    <ul class="clean lt-promise">
+    <ul class="clean lt-promise rv">
       <li><h3>Les photos restent sur votre téléphone</h3><p>Les photos de votre lettre sont lues sur votre téléphone et ne sont jamais téléversées.</p></li>
-      <li><h3>Aucune donnée conservée à votre sujet</h3><p>Pour expliquer votre lettre, son texte est envoyé à l’IA. Lantern ne le conserve pas. Ce que vous enregistrez reste sur votre téléphone, avec un bouton « Tout effacer ».</p></li>
+      <li><h3>Aucune donnée conservée à votre sujet</h3><p>Seuls les mots que vous choisissez sont envoyés pour être expliqués, et Lantern ne les conserve pas. Ce que vous enregistrez reste sur votre téléphone, avec un bouton « Tout effacer ».</p></li>
       <li><h3>Aucune condition cachée</h3><p>Pas de publicité, aucune vente de données, aucune recommandation vers un cabinet d’avocats. Gratuit pour les particuliers, pour toujours. Les organismes qui utilisent Lantern ne voient jamais vos renseignements.</p></li>
     </ul>
   </div>

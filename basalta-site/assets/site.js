@@ -146,3 +146,32 @@
     day.querySelectorAll('.day-steps li').forEach(function (li) { so.observe(li); });
   } else { visible = true; schedule(); }
 })();
+
+// Lantern page: the lantern lights the letter once when on screen (Replay restarts it); sections rise in as they scroll into view.
+(function () {
+  var scene = document.querySelector('.lt-scene.intro');
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var rv = document.querySelectorAll('.rv');
+  if (rv.length && !reduce && 'IntersectionObserver' in window) {
+    document.documentElement.classList.add('js');
+    var ro = new IntersectionObserver(function (en) {
+      en.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); ro.unobserve(e.target); } });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    rv.forEach(function (el) { ro.observe(el); });
+  }
+  if (!scene || reduce) return;
+  var btn = document.querySelector('.lt-replay');
+  var timer;
+  function play() {
+    scene.classList.remove('go'); void scene.offsetWidth; scene.classList.add('go');
+    if (btn) { btn.hidden = true; clearTimeout(timer); timer = setTimeout(function () { btn.hidden = false; }, 8200); }
+  }
+  if (btn) btn.addEventListener('click', function () {
+    scene.classList.remove('intro'); void scene.offsetWidth; scene.classList.add('intro'); play();
+  });
+  if (!('IntersectionObserver' in window)) { play(); return; }
+  var io = new IntersectionObserver(function (en) {
+    if (en[0].isIntersecting) { io.disconnect(); play(); }
+  }, { threshold: 0.3 });
+  io.observe(scene);
+})();
