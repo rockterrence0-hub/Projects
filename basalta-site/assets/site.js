@@ -149,7 +149,7 @@
 
 // Lantern page: the lantern lights the letter once when on screen (Replay restarts it); sections rise in as they scroll into view.
 (function () {
-  var scene = document.querySelector('.lt-scene.intro');
+  var scene = document.querySelector('.lt-scene');
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var rv = document.querySelectorAll('.rv');
   if (rv.length && !reduce && 'IntersectionObserver' in window) {
@@ -160,11 +160,14 @@
     rv.forEach(function (el) { ro.observe(el); });
   }
   if (!scene || reduce) return;
+  // The dark starting state only applies once this script runs, so without it the scene simply shows lit.
+  scene.classList.add('intro');
   var btn = document.querySelector('.lt-replay');
-  var timer;
+  var shown = false;
   function play() {
     scene.classList.remove('go'); void scene.offsetWidth; scene.classList.add('go');
-    if (btn) { btn.hidden = true; clearTimeout(timer); timer = setTimeout(function () { btn.hidden = false; }, 8200); }
+    // Replay appears after the first play and then stays, so keyboard focus is never lost.
+    if (btn && !shown) { shown = true; setTimeout(function () { btn.hidden = false; }, 8200); }
   }
   if (btn) btn.addEventListener('click', function () {
     scene.classList.remove('intro'); void scene.offsetWidth; scene.classList.add('intro'); play();

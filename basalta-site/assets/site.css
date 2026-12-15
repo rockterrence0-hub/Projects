@@ -579,7 +579,7 @@ main.lt:lang(fr) .lt-night h1{font-size:clamp(34px,3.9vw,52px)}
 .lt-letter .ln{display:block;height:7px;border-radius:9px;background:#E4DDD2}
 .ln.w9{width:92%}.ln.w8{width:80%}.ln.w7{width:70%}.ln.w6{width:60%}.ln.w4{width:40%}
 .ln.sig{margin-top:8px;height:2px;background:#B3A899}
-.lt-letter .j{padding:0 2px;border-radius:4px;background:linear-gradient(90deg,var(--glow-soft),#FFE2B3) no-repeat;background-size:100% 100%;box-shadow:inset 0 -2px 0 var(--glow)}
+.lt-letter .j{padding:0 2px;margin:0 -2px;border-radius:4px;background:linear-gradient(90deg,var(--glow-soft),#FFE2B3) no-repeat;background-size:100% 100%;box-shadow:inset 0 -2px 0 var(--glow)}
 .lt-note{position:absolute;right:0;width:43%;background:rgba(10,40,50,.82);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,214,150,.35);border-radius:14px;padding:11px 14px;font-size:13px;line-height:1.4;color:#E6F1F3;box-shadow:0 16px 36px rgba(0,0,0,.4)}
 .lt-note b{display:block;color:var(--glow-2);font-weight:600;margin-bottom:2px}
 .lt-note.n1{top:30%}.lt-note.n2{top:51.5%}.lt-note.n3{top:73%}
