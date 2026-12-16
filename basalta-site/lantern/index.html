@@ -45,7 +45,7 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="site-header">
+<header class="site-header lt-head">
   <div class="wrap nav">
     <a class="brand" href="/" aria-label="Basalta home">
       <img src="/assets/brand/basalta-mark.svg" alt="" width="34" height="34">
@@ -102,22 +102,63 @@
         <p class="lt-note n1" aria-hidden="true"><b>Working notice</b>You keep working, and are paid, until your last day.</p>
         <p class="lt-note n2" aria-hidden="true"><b>Release</b>A paper saying you won’t ask for more or sue later.</p>
         <p class="lt-note n3" aria-hidden="true"><b>A deadline</b>You can ask for more time and get free advice first.</p>
-        <svg class="lt-lamp" viewBox="0 0 120 190" aria-hidden="true" focusable="false">
-        <defs>
-          <radialGradient id="lt-flame" cx="50%" cy="62%" r="55%"><stop offset="0" stop-color="#FFF6DF"/><stop offset=".45" stop-color="#FFD089"/><stop offset="1" stop-color="#E09A3A"/></radialGradient>
-          <radialGradient id="lt-glass" cx="50%" cy="58%" r="60%"><stop offset="0" stop-color="#FFD9A0" stop-opacity=".75"/><stop offset="1" stop-color="#E09A3A" stop-opacity=".08"/></radialGradient>
-        </defs>
-        <path class="lt-hook" d="M60 2v14" />
-        <circle class="lt-ring" cx="60" cy="24" r="9" />
-        <path class="lt-cap" d="M34 48 L46 34 H74 L86 48 Z" />
-        <rect class="lt-glassbg" x="36" y="50" width="48" height="96" rx="6" />
-        <g class="lt-flamewrap"><path class="lt-flame" d="M60 74 C68 88 72 98 72 108 C72 117 66 124 60 124 C54 124 48 117 48 108 C48 98 52 88 60 74 Z" /></g>
-        <rect class="lt-frame" x="36" y="50" width="48" height="96" rx="6" />
-        <path class="lt-bars" d="M52 50v96 M68 50v96" />
-        <path class="lt-base" d="M30 148 H90 L84 162 H36 Z" />
-      </svg>
+        <svg class="lt-lamp" viewBox="0 0 170 320" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="lm-front" x1="0" x2="1"><stop offset="0" stop-color="#121416"/><stop offset=".18" stop-color="#2B3035"/><stop offset=".5" stop-color="#1A1D21"/><stop offset="1" stop-color="#0E1012"/></linearGradient>
+            <linearGradient id="lm-side" x1="0" x2="1"><stop offset="0" stop-color="#0B0C0E"/><stop offset="1" stop-color="#191C1F"/></linearGradient>
+            <linearGradient id="lm-roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#30353A"/><stop offset="1" stop-color="#121416"/></linearGradient>
+            <radialGradient id="lm-inside" cx="50%" cy="52%" r="65%"><stop offset="0" stop-color="#FFD493" stop-opacity=".95"/><stop offset=".35" stop-color="#E7A24A" stop-opacity=".7"/><stop offset=".75" stop-color="#5A3514" stop-opacity=".85"/><stop offset="1" stop-color="#21150A"/></radialGradient>
+            <radialGradient id="lm-sidein" cx="0%" cy="50%" r="110%"><stop offset="0" stop-color="#E9A54E" stop-opacity=".75"/><stop offset="1" stop-color="#2A1A0B"/></radialGradient>
+            <linearGradient id="lm-candle" x1="0" x2="1"><stop offset="0" stop-color="#E8D3AE"/><stop offset=".45" stop-color="#FFF4DC"/><stop offset="1" stop-color="#CDB287"/></linearGradient>
+            <radialGradient id="lm-candletop" cx="50%" cy="0%" r="100%"><stop offset="0" stop-color="#FFE9B8"/><stop offset="1" stop-color="#F3D9A6" stop-opacity="0"/></radialGradient>
+            <radialGradient id="lm-flame" cx="50%" cy="70%" r="60%"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".3" stop-color="#FFF3C4"/><stop offset=".7" stop-color="#FFC25A"/><stop offset="1" stop-color="#F08A1E"/></radialGradient>
+            <radialGradient id="lm-halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFE2A6" stop-opacity=".9"/><stop offset=".5" stop-color="#FFB955" stop-opacity=".35"/><stop offset="1" stop-color="#FFB955" stop-opacity="0"/></radialGradient>
+            <clipPath id="lm-win"><path d="M46 250 V152 A33 33 0 0 1 112 152 V250 Z"/></clipPath>
+          </defs>
+          <!-- ring handle and finial -->
+          <path d="M66 40 C66 12 104 12 104 40" fill="none" stroke="#0F1113" stroke-width="7" stroke-linecap="round"/>
+          <path d="M70 36 C71 18 99 18 100 36" fill="none" stroke="#4A5057" stroke-width="1.5" stroke-linecap="round" opacity=".7"/>
+          <rect x="74" y="38" width="22" height="16" rx="2" fill="url(#lm-front)"/><path d="M96 38 L104 34 V50 L96 54 Z" fill="url(#lm-side)"/>
+          <!-- roof -->
+          <path d="M34 98 L60 58 H110 L124 98 Z" fill="url(#lm-roof)"/>
+          <path d="M124 98 L110 58 L120 53 L148 90 Z" fill="#0C0E10"/>
+          <path d="M60 58 H110" stroke="#5C636A" stroke-width="1.2" opacity=".8"/>
+          <rect x="28" y="96" width="100" height="10" rx="2" fill="url(#lm-front)"/><path d="M128 96 L152 88 V97 L128 106 Z" fill="url(#lm-side)"/>
+          <!-- side panel (depth) -->
+          <path d="M122 106 L146 98 V256 L122 264 Z" fill="url(#lm-side)"/>
+          <path class="lm-lit" d="M128 250 V150 Q128 128 134 125 Q140 122 140 140 V244 Z" fill="url(#lm-sidein)"/>
+          <path d="M128 250 V150 Q128 128 134 125 Q140 122 140 140 V244 Z" fill="none" stroke="#06080A" stroke-width="2"/>
+          <path d="M131 236 L137 148" stroke="#fff" stroke-width="1.2" opacity=".18"/>
+          <!-- front window: lit interior, candle, flame -->
+          <g clip-path="url(#lm-win)">
+            <rect class="lm-lit" x="44" y="118" width="70" height="134" fill="url(#lm-inside)"/>
+            <ellipse class="lm-halo" cx="79" cy="176" rx="36" ry="42" fill="url(#lm-halo)"/>
+            <rect x="62" y="200" width="34" height="56" rx="3" fill="url(#lm-candle)"/>
+            <ellipse cx="79" cy="200" rx="17" ry="4" fill="#F7E4BE"/>
+            <ellipse cx="79" cy="200" rx="13" ry="2.6" fill="url(#lm-candletop)"/>
+            <path d="M79 199 V191" stroke="#2A1D12" stroke-width="1.6" stroke-linecap="round"/>
+            <g class="lt-flamewrap"><g class="lm-flame">
+              <path d="M79 146 C83 158 90 171 90 182 C90 190 85 195 79 195 C73 195 68 190 68 182 C68 171 75 158 79 146 Z" fill="url(#lm-flame)"/>
+              <ellipse cx="79" cy="184" rx="4.6" ry="9.5" fill="#FFFDF4"/>
+              <ellipse cx="79" cy="192.5" rx="3.2" ry="1.8" fill="#8FB8D8" opacity=".55"/>
+            </g></g>
+            <path d="M52 236 L66 140" stroke="#fff" stroke-width="3" opacity=".10"/>
+            <path d="M58 244 L74 136" stroke="#fff" stroke-width="1.2" opacity=".16"/>
+          </g>
+          <!-- front frame around the arched window -->
+          <path fill-rule="evenodd" d="M30 106 H122 V264 H30 Z M46 250 V152 A33 33 0 0 1 112 152 V250 Z" fill="url(#lm-front)"/>
+          <path class="lm-rim" d="M46 250 V152 A33 33 0 0 1 112 152 V250" fill="none" stroke="#F0B35A" stroke-width="1.4" opacity=".45"/>
+          <path d="M30 106 H122" stroke="#5C636A" stroke-width="1" opacity=".7"/>
+          <path d="M31 107 V263" stroke="#3E444A" stroke-width="1.2" opacity=".8"/>
+          <circle cx="38" cy="180" r="2.2" fill="#2D3237"/>
+          <!-- base -->
+          <rect x="24" y="262" width="104" height="16" rx="2" fill="url(#lm-front)"/>
+          <path d="M128 262 L154 253 V269 L128 278 Z" fill="url(#lm-side)"/>
+          <path d="M24 263 H128" stroke="#F0B35A" stroke-width="1" opacity=".25"/>
+          <rect x="28" y="278" width="10" height="6" fill="#0E1012"/><rect x="114" y="278" width="10" height="6" fill="#0E1012"/>
+        </svg>
       </div>
-      <button class="lt-replay" type="button" hidden>Replay</button>
+      <div class="lt-ctrl"><button class="lt-pause" type="button" aria-pressed="false">Pause flame</button><button class="lt-replay" type="button" hidden>Replay</button></div>
     </div>
   </div>
 </section>

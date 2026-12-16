@@ -159,6 +159,13 @@
     }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
     rv.forEach(function (el) { ro.observe(el); });
   }
+  // Pause flame: stills the candle's flicker and glow (WCAG 2.2.2). Reduced motion never runs it.
+  var pause = document.querySelector('.lt-pause');
+  if (pause && scene) pause.addEventListener('click', function () {
+    var on = pause.getAttribute('aria-pressed') !== 'true';
+    pause.setAttribute('aria-pressed', on ? 'true' : 'false');
+    scene.classList.toggle('still', on);
+  });
   if (!scene || reduce) return;
   // The dark starting state only applies once this script runs, so without it the scene simply shows lit.
   scene.classList.add('intro');
