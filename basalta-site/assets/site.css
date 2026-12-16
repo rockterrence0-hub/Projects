@@ -714,7 +714,7 @@ ul.lt-who li:hover{transform:translateY(-2px);box-shadow:0 18px 36px -18px rgba(
 @media (max-width:640px){
   .lt-paths,.lt-tools,ul.lt-who{grid-template-columns:1fr}
   .lt-table{font-size:14px}.lt-table th,.lt-table td{padding:12px 10px}
-  .lt-scene{aspect-ratio:auto;display:grid;gap:8px;padding-top:40px}
+  .lt-scene{aspect-ratio:auto;display:grid;gap:8px;padding-top:68px}
   .lt-pool{background:radial-gradient(circle at 68% 22%,rgba(255,214,150,.5) 0,rgba(240,179,90,.2) 90px,rgba(240,179,90,.06) 160px,transparent 220px)}
   .lt-lamp{top:-6px;width:23%}
   .lt-letter{position:relative;font-size:12px;gap:6px;width:76%;top:0;padding:6% 6% 7%;margin-bottom:8px}

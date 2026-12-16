@@ -161,6 +161,7 @@
   }
   // Pause flame: stills the candle's flicker and glow (WCAG 2.2.2). Reduced motion never runs it.
   var pause = document.querySelector('.lt-pause');
+  if (pause && scene && !reduce) pause.hidden = false;
   if (pause && scene) pause.addEventListener('click', function () {
     var on = pause.getAttribute('aria-pressed') !== 'true';
     pause.setAttribute('aria-pressed', on ? 'true' : 'false');
