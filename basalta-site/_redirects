@@ -8,6 +8,6 @@ https://www.doulaledger.ca/  /doula-ledger/  200!
 # Lantern: the "open the app" buttons on /lantern/ and /lantern/fr/ go to /lantern/app/,
 # which forwards to the public app (published 2026-12-15). If the app is ever taken down,
 # put "# " in front of the next line and /lantern/app/ shows its short holding page again.
-/lantern/app  https://lantern.glideos.app  302!
-# French buttons ask the app to open in French (the app reads ?lang=fr once it supports it).
+/lantern/app  https://lantern.glideos.app/?lang=en  302!
+# Each page asks the app to open in its language (the app remembers the choice on that phone).
 /lantern/fr/app  https://lantern.glideos.app/?lang=fr  302!
