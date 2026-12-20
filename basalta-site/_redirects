@@ -14,5 +14,6 @@ https://www.doulaledger.ca/  /doula-ledger/  200!
 
 # Spreadsheet cleanup: every "Get it cleaned" button goes to /spreadsheet-cleanup/pay/.
 # Until the Stripe payment link exists, that page asks people to book by email.
-# Once it exists, paste the link in place of STRIPE_PAYMENT_LINK and remove the "# " in front of the next line.
-# /spreadsheet-cleanup/pay  STRIPE_PAYMENT_LINK  302!
+# Stripe payment link in the Basalta Stripe account (made 2026-12-20). If it is ever turned off, put "# " in front
+# of the next line and the holding page asks people to book by email again.
+/spreadsheet-cleanup/pay  https://buy.stripe.com/6oUaEWdweabY9kO4cY7EQ00  302!
