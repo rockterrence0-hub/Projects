@@ -11,3 +11,8 @@ https://www.doulaledger.ca/  /doula-ledger/  200!
 /lantern/app  https://lantern.glideos.app/?lang=en  302!
 # Each page asks the app to open in its language (the app remembers the choice on that phone).
 /lantern/fr/app  https://lantern.glideos.app/?lang=fr  302!
+
+# Spreadsheet cleanup: every "Get it cleaned" button goes to /spreadsheet-cleanup/pay/.
+# Until the Stripe payment link exists, that page asks people to book by email.
+# Once it exists, paste the link in place of STRIPE_PAYMENT_LINK and remove the "# " in front of the next line.
+# /spreadsheet-cleanup/pay  STRIPE_PAYMENT_LINK  302!

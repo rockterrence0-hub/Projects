@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F4F1EC">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site.css">
+<title>Payment received: send your spreadsheet | Basalta</title>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="/" aria-label="Basalta home">
+      <img src="/assets/brand/basalta-mark.svg" alt="" width="34" height="34">
+      <span class="brand-word">BASALTA</span>
+    </a>
+  </div>
+</header>
+<main id="main">
+<section class="section">
+  <div class="wrap sc-intake">
+    <div>
+      <p class="kicker">Spreadsheet cleanup, by Basalta</p>
+      <h1 style="font-size:clamp(40px,5.6vw,64px);line-height:1.02;letter-spacing:-0.025em;margin-top:10px">Thank you. Now send me your spreadsheet.</h1>
+      <p class="lede" style="margin-top:18px">Your payment went through and Stripe has emailed your receipt. One last step, then the work is mine.</p>
+      <ol class="clean sc-steps">
+        <li><span class="n done">✓</span><span><b>Paid.</b> $199 CAD, flat.</span></li>
+        <li><span class="n">2</span><span><b>Send your file</b> with the form on this page. Use the same email you paid with so I can match them up.</span></li>
+        <li><span class="n">3</span><span><b>Get it back</b> within 5 business days. If your file is bigger than the cleanup covers, I’ll tell you before I start.</span></li>
+      </ol>
+      <p class="contact-alt">File too large or something not working? Email it to <a href="mailto:hello@basalta.ca?subject=My%20spreadsheet%20for%20cleanup">hello@basalta.ca</a>.</p>
+    </div>
+    <form class="form" name="cleanup" method="POST" action="/spreadsheet-cleanup/received/" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="cleanup">
+      <p class="hp"><label>Leave this empty <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <div class="form-row">
+        <div class="field"><label for="c-name">Your name</label><input type="text" id="c-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="c-business">Business <span class="opt">(optional)</span></label><input type="text" id="c-business" name="business" autocomplete="organization"></div>
+      </div>
+      <div class="field"><label for="c-email">Email you paid with</label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="c-file">Your spreadsheet</label><input id="c-file" name="spreadsheet" type="file" accept=".xlsx,.xls,.xlsm,.csv,.ods" aria-describedby="c-file-hint"><span class="hint" id="c-file-hint">Excel, CSV or OpenDocument, up to 8 MB.</span></div>
+      <p class="sc-or">or</p>
+      <div class="field"><label for="c-link">Google Sheets link <span class="opt">(optional)</span></label><input id="c-link" name="sheet_link" type="url" placeholder="https://docs.google.com/spreadsheets/…" aria-describedby="c-link-hint"><span class="hint" id="c-link-hint">Share it with hello@basalta.ca as an editor first.</span></div>
+      <div class="field"><label for="c-message">What bugs you most about it?</label><textarea id="c-message" name="message" required aria-describedby="c-message-hint"></textarea><span class="hint" id="c-message-hint">For example: “Clients are listed twice and I can never sort by date.”</span></div>
+      <button class="btn btn-dark" type="submit">Send my spreadsheet</button>
+      <p class="form-note">I use your file only to do the cleanup and delete it 30 days after I send it back. See the <a href="/privacy/">privacy policy</a>.</p>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="/"><img src="/assets/brand/basalta-mark-on-dark.svg" alt="" width="30" height="30" style="width:30px;height:30px"><span class="brand-word" style="font-size:18px">BASALTA</span></a>
+      <p>Foundation, care, progress.</p>
+    </div>
+    <address>Basalta, Terrence Rock, sole proprietor<br>15-75 Bayly St W #3020, Ajax, Ontario, L1S 7K7, Canada<br><a href="mailto:hello@basalta.ca">hello@basalta.ca</a></address>
+    <nav aria-label="Footer"><a href="/">Custom business apps</a><a href="/spreadsheet-cleanup/">Spreadsheet cleanup</a><a href="/privacy/">Privacy policy</a></nav>
+  </div>
+</footer>
+</body>
+</html>
