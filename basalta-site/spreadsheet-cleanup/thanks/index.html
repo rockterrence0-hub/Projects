@@ -26,11 +26,11 @@
     <div>
       <p class="kicker">Spreadsheet cleanup, by Basalta</p>
       <h1 style="font-size:clamp(40px,5.6vw,64px);line-height:1.02;letter-spacing:-0.025em;margin-top:10px">Thank you. Now send me your spreadsheet.</h1>
-      <p class="lede" style="margin-top:18px">Your payment went through and Stripe has emailed your receipt. One last step, then the work is mine.</p>
+      <p class="lede" style="margin-top:18px">Stripe emails your receipt to the address you paid with. One last step, then the work is mine.</p>
       <ol class="clean sc-steps">
         <li><span class="n done">✓</span><span><b>Paid.</b> $199 CAD, flat.</span></li>
         <li><span class="n">2</span><span><b>Send your file</b> with the form on this page. Use the same email you paid with so I can match them up.</span></li>
-        <li><span class="n">3</span><span><b>Get it back</b> within 5 business days. If your file is bigger than the cleanup covers, I’ll tell you before I start.</span></li>
+        <li><span class="n">3</span><span><b>Get it back</b> within 5 business days. If your file is bigger than the cleanup covers, I’ll tell you before I start, and you choose a full refund or a written quote.</span></li>
       </ol>
       <p class="contact-alt">File too large or something not working? Email it to <a href="mailto:hello@basalta.ca?subject=My%20spreadsheet%20for%20cleanup">hello@basalta.ca</a>.</p>
     </div>
@@ -42,7 +42,7 @@
         <div class="field"><label for="c-business">Business <span class="opt">(optional)</span></label><input type="text" id="c-business" name="business" autocomplete="organization"></div>
       </div>
       <div class="field"><label for="c-email">Email you paid with</label><input id="c-email" name="email" type="email" autocomplete="email" required></div>
-      <div class="field"><label for="c-file">Your spreadsheet</label><input id="c-file" name="spreadsheet" type="file" accept=".xlsx,.xls,.xlsm,.csv,.ods" aria-describedby="c-file-hint"><span class="hint" id="c-file-hint">Excel, CSV or OpenDocument, up to 8 MB.</span></div>
+      <div class="field"><label for="c-file">Your spreadsheet file</label><input id="c-file" name="spreadsheet" type="file" accept=".xlsx,.xls,.xlsm,.csv,.ods" aria-describedby="c-file-hint"><span class="hint" id="c-file-hint">Excel, CSV or OpenDocument, up to 8 MB. Send a file or a Google Sheets link below.</span></div>
       <p class="sc-or">or</p>
       <div class="field"><label for="c-link">Google Sheets link <span class="opt">(optional)</span></label><input id="c-link" name="sheet_link" type="url" placeholder="https://docs.google.com/spreadsheets/…" aria-describedby="c-link-hint"><span class="hint" id="c-link-hint">Share it with hello@basalta.ca as an editor first.</span></div>
       <div class="field"><label for="c-message">What bugs you most about it?</label><textarea id="c-message" name="message" required aria-describedby="c-message-hint"></textarea><span class="hint" id="c-message-hint">For example: “Clients are listed twice and I can never sort by date.”</span></div>
