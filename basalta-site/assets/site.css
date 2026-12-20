@@ -871,3 +871,69 @@ main.lt .contact{background:radial-gradient(60% 90% at 0% 0%,rgba(255,246,223,.5
 }
 .sc-door-alt{margin-top:14px;font-size:15px;color:var(--muted)}
 .sc-door-alt a{color:var(--ink);font-weight:600}
+
+/* ===== Home page rebuild (2026-12-20): one story (checklist, cleanup, app), two backgrounds (stone + basalt), one card style ===== */
+.hm .section:not(.dark){background:var(--bg)}
+.hm .section.sep{border-top:1px solid var(--line)}
+.hm .card{background:var(--surface);border:1px solid var(--line);box-shadow:0 1px 0 rgba(14,18,21,.03),0 18px 40px -28px rgba(14,18,21,.25)}
+.hm .dark .card{border-color:transparent;box-shadow:none}
+.hm .dark .rail-hint{color:var(--mist-2)}
+/* hero byline photo */
+.byline-photo{width:48px;height:48px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--ember)}
+/* ways to start: a three-step ladder */
+.ladder{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;counter-reset:ld;position:relative}
+.ld{counter-increment:ld;position:relative;gap:12px;padding:28px 26px 26px}
+.ld::before{content:counter(ld);position:absolute;top:-17px;left:26px;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:italic 600 18px/1 var(--serif);background:var(--ink);color:var(--ember);box-shadow:0 0 0 5px var(--bg)}
+.ld:not(:last-child)::after{content:'';position:absolute;top:0;left:calc(100% + 1px);width:16px;height:1.5px;background:var(--line);transform:translateY(-1px)}
+.ld-tag{font-family:var(--serif);font-weight:600;font-size:30px;line-height:1.05;letter-spacing:-0.01em;color:var(--ink);margin-top:8px}
+.ld-tag span{font-family:var(--sans);font-size:14px;font-weight:600;letter-spacing:0;color:var(--muted)}
+.ld h3{font-family:var(--sans);font-size:19px;font-weight:600;line-height:1.3}
+.ld-link{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font-weight:600;color:var(--ink);text-decoration:none;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ld-link::after{content:'';width:30px;height:30px;border-radius:50%;flex:none;background:var(--ember-tint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10h10M11 6l4 4-4 4' fill='none' stroke='%23B8480B' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat;transition:transform .15s ease,background-color .15s ease}
+.ld-link:hover::after{transform:translateX(3px)}
+.ld-main{background:var(--ink)!important;border-color:var(--ink)!important;color:#EDEFF1}
+.ld-main::before{background:var(--ember);color:var(--ink);box-shadow:0 0 0 5px var(--bg)}
+.ld-main .ld-tag{color:#fff}
+.ld-main .ld-tag span{color:var(--mist-2)}
+.ld-main h3{color:#fff}
+.ld-main p{color:var(--mist)}
+.ld-main .ld-link{color:#fff;border-top-color:var(--dark-line)}
+.ld-main .ld-link::after{background-color:var(--ember);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10h10M11 6l4 4-4 4' fill='none' stroke='%230E1215' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.ld-main :focus-visible,.ld-main.ld :focus-visible{outline-color:var(--ember)}
+/* what an app replaces, on basalt */
+.hm .dark .card .replaces{border-top-color:var(--line)}
+/* client quote */
+.quote{margin:clamp(40px,6vw,64px) 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 clamp(18px,3vw,32px);align-items:start;max-width:980px}
+.quote::before{content:'\201C';font-family:var(--serif);font-weight:600;font-size:clamp(84px,9vw,120px);line-height:.8;color:var(--ember);grid-row:span 2}
+.quote blockquote{margin:0}
+.quote blockquote p{font-family:var(--serif);font-weight:500;font-size:clamp(22px,2.4vw,30px);line-height:1.35;letter-spacing:-0.01em;color:var(--ink);text-wrap:pretty}
+.quote figcaption{margin-top:18px;font-size:15px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.quote figcaption b{color:var(--ink);font-weight:600}
+/* own it / hosted: same card style */
+.hm .option{display:grid;gap:8px;border-radius:var(--radius)}
+.hm .option h3{font-family:var(--sans);font-size:18px;font-weight:600;color:var(--ink)}
+.hm .option p{color:var(--ink-2)}
+/* about with portrait */
+.about-hm{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(36px,6vw,96px);align-items:center}
+.portrait{margin:0;position:relative}
+.portrait img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:24px;box-shadow:0 30px 60px -20px rgba(14,18,21,.35)}
+.portrait::after{content:'';position:absolute;left:-14px;bottom:-14px;width:46%;height:46%;border-radius:24px;border:1.5px solid var(--ember);z-index:-1}
+.portrait{isolation:isolate}
+.about-hm .about-copy{display:grid;gap:18px}
+.about-hm .about-copy p{font-size:17px;line-height:1.65;color:var(--ink-2);max-width:34em}
+.tenets{display:grid;gap:12px;margin-top:6px;border-top:1px solid var(--line);padding-top:20px}
+.tenets li{position:relative;padding-left:22px;font-size:16px;line-height:1.55;color:var(--ink-2)}
+.tenets li::before{content:'';position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--ember);transform:rotate(45deg)}
+.tenets b{color:var(--ink)}
+/* contact on basalt */
+.hm .contact.dark{background:var(--ink);color:#EDEFF1}
+.hm .contact.dark h2{color:#fff}
+.hm .contact.dark .lede{color:var(--mist)}
+.hm .contact.dark .contact-alt{color:var(--mist)}
+.hm .contact.dark .contact-alt a{color:var(--ember)}
+.hm .contact.dark :focus-visible{outline-color:var(--ember)}
+.hm .contact.dark .form :focus-visible{outline-color:var(--ember-deep)}
+.hm .contact.dark + *,.hm + footer{border-top:1px solid var(--dark-line)}
+@media (max-width:1040px){.ladder{grid-template-columns:1fr;gap:30px;max-width:640px}.ld:not(:last-child)::after{display:none}}
+@media (max-width:900px){.about-hm{grid-template-columns:1fr}.portrait{max-width:420px}.quote{grid-template-columns:1fr}.quote::before{grid-row:auto;margin-bottom:-18px}}
+@media (max-width:720px){.hm .options{grid-template-columns:1fr}.portrait{max-width:none;margin-right:14px}.portrait::after{left:-10px;bottom:-10px}}
