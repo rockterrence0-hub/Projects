@@ -186,3 +186,21 @@
   }, { threshold: 0.3 });
   io.observe(scene);
 })();
+
+// Spreadsheet checklist (2026-12-20): count the ticked signs and show the matching advice. Without this script all three bands show.
+(function () {
+  var tool = document.querySelector('[data-ck]');
+  if (!tool) return;
+  var boxes = tool.querySelectorAll('.ck-list input[type=checkbox]');
+  var count = tool.querySelector('[data-ck-count]');
+  tool.classList.add('ck-live');
+  function update() {
+    var n = 0;
+    boxes.forEach(function (b) { if (b.checked) n++; });
+    count.textContent = n;
+    var band = n <= 1 ? 'low' : n <= 3 ? 'mid' : 'high';
+    tool.setAttribute('data-show', band);
+  }
+  boxes.forEach(function (b) { b.addEventListener('change', update); });
+  update();
+})();
