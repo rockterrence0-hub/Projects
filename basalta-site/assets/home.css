@@ -191,4 +191,5 @@ body.hp{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(
   .hp-btn:hover{background:#FFFFFF}
   .hp-ask .hp-btn{background:#3D1E45;color:#FFFFFF!important}
   .hp-menu-panel{background:#2A1A32;color:#F3EAF5}
+  .hp-case h3 img{background:#F8F4F8;padding:3px}
 }
