@@ -38,6 +38,7 @@ body.hp{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(
 .hp-menu-panel{position:absolute;right:0;top:calc(100% + 10px);z-index:10;width:min(280px,calc(100vw - 40px));background:var(--card);color:var(--ink);border-radius:18px;padding:10px 18px 16px;display:flex;flex-direction:column;box-shadow:0 24px 48px -20px rgba(0,0,0,.5)}
 .hp-menu-panel a{border-bottom:1px solid var(--line-soft);font-weight:600}
 .hp-menu-panel .hp-pill{border:0;justify-content:center;margin-top:12px}
+.hp-menu-panel .hp-pill:hover{background:var(--gold-deep)}
 
 /* hero */
 .hp-hero{background:var(--plum);color:#FFFFFF;padding:clamp(36px,6vw,88px) 0 clamp(64px,8vw,112px)}
@@ -155,7 +156,7 @@ body.hp{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(
 /* footer */
 .hp-foot{background:var(--plum-deep);color:var(--lilac);padding:48px 0 56px;font-size:15px}
 .hp-foot-grid{display:flex;flex-wrap:wrap;gap:28px 64px;justify-content:space-between}
-.hp-foot .hp-brand{color:#FFFFFF;font-size:24px;min-height:0}
+.hp-foot .hp-brand{color:#FFFFFF;font-size:24px;min-height:0;margin:0}
 .hp-foot p{margin:6px 0 0}
 .hp-foot address{font-style:normal;line-height:1.7}
 .hp-foot a{color:#FFFFFF}
@@ -190,6 +191,7 @@ body.hp{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(
   .hp-btn{background:#F3C24F;color:#22112A!important}
   .hp-btn:hover{background:#FFFFFF}
   .hp-ask .hp-btn{background:#3D1E45;color:#FFFFFF!important}
+  .hp-ask .hp-btn:hover{background:#2C1433}
   .hp-menu-panel{background:#2A1A32;color:#F3EAF5}
   .hp-case h3 img{background:#F8F4F8;padding:3px}
 }
