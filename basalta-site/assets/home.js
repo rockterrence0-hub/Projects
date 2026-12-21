@@ -13,7 +13,7 @@
     });
   });
   if (go && msg) go.addEventListener('click', function () {
-    if (!msg.value.trim()) msg.value = picked === 'Something else' ? '' : picked + ' keeps me busy. ';
+    if (!msg.value.trim()) msg.value = picked === 'Something else' ? '' : 'What keeps me busy: ' + picked.toLowerCase() + '. ';
     setTimeout(function () { msg.focus({ preventScroll: true }); msg.setSelectionRange(msg.value.length, msg.value.length); }, 400);
   });
   document.querySelectorAll('.hp-menu-panel a').forEach(function (a) {
