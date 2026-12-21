@@ -186,3 +186,17 @@
   }, { threshold: 0.3 });
   io.observe(scene);
 })();
+
+// Lantern: adds one to today's anonymous count of visits to the English or French page.
+// Only "this page was opened" is sent (no cookie, nothing stored on the device), to /lantern/count,
+// which _redirects passes to the Lantern app. If it fails, nothing on the page changes.
+(function () {
+  var p = location.pathname.replace(/\/+$/, '');
+  var place = p === '/lantern' ? 'page_en' : p === '/lantern/fr' ? 'page_fr' : '';
+  if (!place) return;
+  var body = JSON.stringify({ place: place });
+  try {
+    if (navigator.sendBeacon && navigator.sendBeacon('/lantern/count', new Blob([body], { type: 'text/plain' }))) return;
+    fetch('/lantern/count', { method: 'POST', body: body, keepalive: true, credentials: 'omit' }).catch(function () {});
+  } catch (e) {}
+})();
