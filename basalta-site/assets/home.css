@@ -253,3 +253,9 @@ body.hp{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(
   .ck-row input:checked+.ck-box::after{border-color:#22112A}
   .ck-row:has(input:checked){border-color:#F3C24F}
 }
+
+/* checklist email sign-up */
+.ck-opt{font-weight:400;color:var(--muted)}
+.ck-consent{display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.45;cursor:pointer;min-height:44px}
+.ck-consent input{flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:var(--plum)}
+@media (prefers-color-scheme:dark){.ck-consent input{accent-color:#F3C24F}}
