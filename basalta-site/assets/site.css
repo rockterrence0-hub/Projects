@@ -796,3 +796,66 @@ main.lt .contact{background:radial-gradient(60% 90% at 0% 0%,rgba(255,246,223,.5
   .before td{font-size:10.5px}
   .sc-col-hide{display:none}
 }
+
+/* ===== Plum look on every page (2026-12-21): same palette, type, header and footer as the home page (home.css).
+   Product scenes keep their own colours (Lantern's night hero and teal, the cleanup before/after sheet). ===== */
+:root{
+  --plum:#3D1E45;--plum-deep:#2C1433;--gold:#F3C24F;--gold-deep:#E0A91F;--on-gold:#22112A;--lilac:#E6D6EC;--lilac-2:#D3BEDD;
+  --bg:#F8F4F8;--surface:#FFFFFF;--surface-2:#F1E9F2;--line:#DCCDE3;
+  --ink:#22112A;--ink-2:#4A3556;--muted:#594766;
+  --ember:#F3C24F;--ember-soft:#F7D57E;--ember-tint:#FBEFCF;--ember-deep:#6E3B7C;
+  --mineral:#D3BEDD;--mineral-deep:#6E3B7C;--mineral-tint:#EADFEE;
+  --dark-2:#2C1433;--dark-line:#4E2D58;--mist:#D9C7E1;--mist-2:#BFA9C9;
+  --serif:'Bricolage Grotesque',system-ui,sans-serif;
+  --sans:'Hanken Grotesk',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+h1,h2,h3{font-weight:700;letter-spacing:-0.025em}
+.dark{background:var(--plum);color:#F3EAF5}
+.dark :focus-visible{outline-color:var(--gold)}
+.btn-primary{background:var(--gold);color:var(--on-gold)}
+.btn-primary:hover{background:var(--gold-deep)}
+.btn-dark{background:var(--plum);color:#fff}
+.btn-dark:hover{background:var(--plum-deep)}
+.btn-line{border-color:var(--lilac-2)}
+.dark .btn-line{border-color:rgba(255,255,255,.45)}
+.dark .btn-primary{color:var(--on-gold)}
+.vid-toggle{font-family:var(--sans)}
+
+/* header: plum bar, text wordmark, gold pill */
+.site-header{background:var(--plum);border-bottom:0;backdrop-filter:none;-webkit-backdrop-filter:none;color:#fff}
+.site-header :focus-visible{outline-color:var(--gold)}
+.brand{color:#fff;min-height:44px}
+.brand-word{font:800 28px/1 var(--serif);letter-spacing:-0.03em}
+.nav-links{font-weight:600}
+.nav-links a:not(.btn){color:var(--lilac);display:inline-flex;align-items:center;min-height:44px}
+.nav-links a:not(.btn):hover,.nav-links a[aria-current]{color:var(--gold)}
+.nav-links a[aria-current]{box-shadow:inset 0 -2px 0 var(--gold)}
+.site-header .btn-dark{background:var(--gold);color:var(--on-gold);font-weight:700}
+.site-header .btn-dark:hover{background:#fff}
+.nav-links .btn{min-height:44px}
+@media (max-width:1080px){
+  .menu summary{border-color:rgba(255,255,255,.5);color:#fff;font-weight:700}
+  .menu[open] summary{border-color:#fff}
+  .menu-panel{color:var(--ink)}
+  .menu-panel a:not(.btn){font-weight:600}
+  .menu-panel .btn-dark:hover{background:var(--gold-deep)}
+}
+
+/* footer */
+footer{background:var(--plum-deep);color:var(--lilac)}
+.foot{font-size:15px}
+.foot .brand{color:#fff;min-height:0}
+.foot .brand-word{font-size:24px}
+.foot a{color:#fff}
+.foot a:hover{color:var(--gold)}
+.foot nav a{display:inline-flex;align-items:center;min-height:44px}
+
+/* Doula Ledger: Basalta plum palette (was cream from the product logo); the logo and app shots keep their colours */
+main.dl{--bg:#F8F4F8;--surface:#FFFFFF;--line:#DCCDE3;--ink:#22112A;--ink-2:#4A3556;--muted:#594766;--ember:#F3C24F;--ember-soft:#F7D57E;--ember-deep:#6E3B7C}
+main.dl .btn-primary{color:var(--on-gold)}
+main.dl .ledger-notes li{border-left-color:var(--lilac-2)}
+main.dl .dark :focus-visible{outline-color:var(--gold)}
+
+/* cleanup page: dark sheet header and flag in plum */
+.after th,.sc-flag{background:var(--plum)}
+.sc-flag b{color:var(--gold)}
