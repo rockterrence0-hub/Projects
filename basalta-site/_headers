@@ -7,3 +7,7 @@
 
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable
+
+/card/terrence-rock.vcf
+  Content-Type: text/vcard; charset=utf-8
+  Content-Disposition: attachment; filename="Terrence-Rock-Basalta.vcf"
