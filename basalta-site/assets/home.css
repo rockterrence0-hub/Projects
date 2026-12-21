@@ -233,6 +233,8 @@ body.hp{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(
 .ck-result{position:sticky;top:24px;background:var(--plum);color:#FFFFFF;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:18px}
 .ck-count{margin:0;font:800 56px/1 var(--display);color:var(--gold)}
 .ck-count b{font-weight:800}
+.ck-count{display:none}.ck-live .ck-count{display:block}
+@media (prefers-reduced-motion:reduce){.ck-row{transition:none}}
 .ck-band{border-top:1px solid rgba(255,255,255,.2);padding-top:16px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
 .ck-band h2{margin:0;font:700 21px/1.25 var(--display)}
 .ck-band p{margin:0;color:var(--lilac)}
