@@ -859,3 +859,4 @@ main.dl .dark :focus-visible{outline-color:var(--gold)}
 /* cleanup page: dark sheet header and flag in plum */
 .after th,.sc-flag{background:var(--plum)}
 .sc-flag b{color:var(--gold)}
+.bubble.in{background:#55325F;color:#F7F0F9}
