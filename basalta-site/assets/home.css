@@ -26,7 +26,7 @@ body.hp{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(
 /* top bar */
 .hp-top{position:sticky;top:0;z-index:50;background:var(--plum);color:#FFFFFF}
 .hp-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
-.hp-brand{display:inline-flex;align-items:center;gap:12px;min-height:44px;font:800 28px/1 var(--display);letter-spacing:-0.03em;text-decoration:none;margin:0}
+.hp-brand{display:inline-flex;align-items:center;gap:10px;min-height:44px;font:800 28px/1 var(--display);letter-spacing:-0.03em;text-decoration:none;margin:0}
 .hp-brand img{width:40px;height:40px;flex:none;display:block}
 /* soft shadow once the page scrolls under the pinned bar (no JS) */
 @supports (animation-timeline:scroll()){.hp-top{animation:hp-lift linear both;animation-timeline:scroll();animation-range:0 64px}}
