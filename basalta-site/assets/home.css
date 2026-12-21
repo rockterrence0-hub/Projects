@@ -117,8 +117,8 @@ body.hp{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(
 .hp-door>div{flex:1 1 360px}
 .hp-door h3{margin:0 0 6px;font:700 24px/1.2 var(--display)}
 .hp-door p{margin:0;color:var(--lilac)}
-.hp-door-price{margin:0;font:800 56px/1 var(--display);color:var(--gold)}
-.hp-door-price small{display:block;font:600 14px/1.4 var(--body);color:var(--lilac-2)}
+.hp-door .hp-door-price{margin:0;font:800 56px/1 var(--display);color:var(--gold)}
+.hp-door .hp-door-price small{display:block;font:600 14px/1.4 var(--body);color:var(--lilac-2)}
 .hp-door .hp-btn{background:var(--gold);color:var(--ink)!important}
 .hp-door .hp-btn:hover{background:#FFFFFF}
 
@@ -138,7 +138,7 @@ body.hp{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(
 .hp-contact{background:var(--plum);color:#FFFFFF;padding:clamp(64px,9vw,112px) 0}
 .hp-contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:40px 64px;align-items:start}
 .hp-contact h2{margin:0 0 14px;font:800 clamp(34px,4.4vw,56px)/1.02 var(--display);letter-spacing:-0.03em}
-.hp-contact p{color:var(--lilac);margin:0 0 12px;max-width:30em}
+.hp-contact-grid>div>p{color:var(--lilac);margin:0 0 12px;max-width:30em}
 .hp-alt a{color:var(--gold);font-weight:700}
 .hp-form{background:var(--card);color:var(--ink);border-radius:24px;padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;gap:16px}
 .hp-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px}
