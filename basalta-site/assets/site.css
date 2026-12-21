@@ -844,7 +844,7 @@ h1,h2,h3{font-weight:700;letter-spacing:-0.025em}
 /* footer */
 footer{background:var(--plum-deep);color:var(--lilac)}
 .foot{font-size:15px}
-.foot .brand{color:#fff;min-height:0}
+.foot .brand{color:#fff;min-height:44px;margin-bottom:0}
 .foot .brand-word{font-size:24px}
 .foot a{color:#fff}
 .foot a:hover{color:var(--gold)}
