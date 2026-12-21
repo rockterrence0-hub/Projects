@@ -824,8 +824,13 @@ h1,h2,h3{font-weight:700;letter-spacing:-0.025em}
 /* header: plum bar, text wordmark, gold pill */
 .site-header{background:var(--plum);border-bottom:0;backdrop-filter:none;-webkit-backdrop-filter:none;color:#fff}
 .site-header :focus-visible{outline-color:var(--gold)}
-.brand{color:#fff;min-height:44px}
+.brand{color:#fff;min-height:44px;gap:12px}
+.brand img{width:40px;height:40px}
 .brand-word{font:800 28px/1 var(--serif);letter-spacing:-0.03em}
+html{scroll-padding-top:92px}
+/* soft shadow once the page scrolls under the pinned bar (no JS) */
+@supports (animation-timeline:scroll()){.site-header{animation:hdr-lift linear both;animation-timeline:scroll();animation-range:0 64px}}
+@keyframes hdr-lift{to{box-shadow:0 12px 28px -14px rgba(34,17,42,.6)}}
 .nav-links{font-weight:600}
 .nav-links a:not(.btn){color:var(--lilac);display:inline-flex;align-items:center;min-height:44px}
 .nav-links a:not(.btn):hover,.nav-links a[aria-current]{color:var(--gold)}
@@ -846,6 +851,8 @@ footer{background:var(--plum-deep);color:var(--lilac)}
 .foot{font-size:15px}
 .foot .brand{color:#fff;min-height:44px;margin-bottom:0}
 .foot .brand-word{font-size:24px}
+.foot .brand{gap:10px}
+.foot .brand img{width:32px;height:32px}
 .foot a{color:#fff}
 .foot a:hover{color:var(--gold)}
 .foot nav a{display:inline-flex;align-items:center;min-height:44px}

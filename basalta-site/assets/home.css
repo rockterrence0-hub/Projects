@@ -10,13 +10,13 @@
   color-scheme:light dark;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:96px;-webkit-text-size-adjust:100%}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body.hp{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--body);overflow-x:hidden}
+body.hp{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--body);overflow-x:hidden;overflow-x:clip}
 .hp img{max-width:100%;height:auto;display:block}
 .hp a{color:inherit}
 .hp :focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
-.skip{position:absolute;left:-9999px;top:8px;z-index:20;background:var(--gold);color:var(--on-gold);padding:10px 16px;border-radius:999px;font-weight:700}
+.skip{position:absolute;left:-9999px;top:8px;z-index:60;background:var(--gold);color:var(--on-gold);padding:10px 16px;border-radius:999px;font-weight:700}
 .skip:focus{left:12px}
 .hp-wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,4vw,56px)}
 .hp-h2{margin:0 0 clamp(28px,4vw,44px);font:700 clamp(30px,3.6vw,48px)/1.08 var(--display);letter-spacing:-0.025em;max-width:20em}
@@ -24,9 +24,13 @@ body.hp{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(
 .hp-tint{background:var(--tint)}
 
 /* top bar */
-.hp-top{background:var(--plum);color:#FFFFFF}
-.hp-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:22px;padding-bottom:6px}
-.hp-brand{display:inline-flex;align-items:center;min-height:44px;font:800 28px/1 var(--display);letter-spacing:-0.03em;text-decoration:none;margin:0}
+.hp-top{position:sticky;top:0;z-index:50;background:var(--plum);color:#FFFFFF}
+.hp-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.hp-brand{display:inline-flex;align-items:center;gap:12px;min-height:44px;font:800 28px/1 var(--display);letter-spacing:-0.03em;text-decoration:none;margin:0}
+.hp-brand img{width:40px;height:40px;flex:none;display:block}
+/* soft shadow once the page scrolls under the pinned bar (no JS) */
+@supports (animation-timeline:scroll()){.hp-top{animation:hp-lift linear both;animation-timeline:scroll();animation-range:0 64px}}
+@keyframes hp-lift{to{box-shadow:0 12px 28px -14px rgba(34,17,42,.6)}}
 .hp-links{display:flex;align-items:center;gap:26px;font-weight:600;font-size:15px}
 .hp-links a,.hp-menu-panel a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
 .hp-links a:not(.hp-pill):hover{color:var(--gold)}
@@ -160,7 +164,8 @@ body.hp{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(
 /* footer */
 .hp-foot{background:var(--plum-deep);color:var(--lilac);padding:48px 0 56px;font-size:15px}
 .hp-foot-grid{display:flex;flex-wrap:wrap;gap:28px 64px;justify-content:space-between}
-.hp-foot .hp-brand{color:#FFFFFF;font-size:24px;min-height:0;margin:0}
+.hp-foot .hp-brand{color:#FFFFFF;font-size:24px;gap:10px;min-height:0;margin:0}
+.hp-foot .hp-brand img{width:32px;height:32px}
 .hp-foot p{margin:6px 0 0}
 .hp-foot address{font-style:normal;line-height:1.7}
 .hp-foot a{color:#FFFFFF}
@@ -172,6 +177,7 @@ body.hp{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(
   .hp-menu{display:block}
 }
 @media (max-width:520px){
+  .hp-nav{padding-top:10px;padding-bottom:10px}
   .hp-ask{padding:20px}
   .hp-busy{padding:24px 22px 20px}
   .hp-btn{width:100%}
@@ -230,7 +236,7 @@ body.hp{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(
 .ck-row:has(input:checked){border-color:var(--plum);background:var(--tint)}
 .ck-text{font-size:17px;line-height:1.5;color:var(--muted)}
 .ck-text b{display:block;color:var(--ink);font-weight:700;margin-bottom:2px}
-.ck-result{position:sticky;top:24px;background:var(--plum);color:#FFFFFF;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:18px}
+.ck-result{position:sticky;top:104px;background:var(--plum);color:#FFFFFF;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:18px}
 .ck-count{margin:0;font:800 56px/1 var(--display);color:var(--gold)}
 .ck-count b{font-weight:800}
 .ck-count{display:none}.ck-live .ck-count{display:block}
