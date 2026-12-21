@@ -860,3 +860,9 @@ main.dl .dark :focus-visible{outline-color:var(--gold)}
 .after th,.sc-flag{background:var(--plum)}
 .sc-flag b{color:var(--gold)}
 .bubble.in{background:#55325F;color:#F7F0F9}
+footer :focus-visible{outline-color:var(--gold)}
+@media (max-width:1080px){.menu-panel :focus-visible{outline-color:var(--plum)}}
+main.dl .day-toggle:focus-visible,main.dl .day-steps button:focus-visible{outline-color:var(--ember-deep)}
+.contact .btn-line{border-color:rgba(34,17,42,.45)}
+.vid-toggle:focus-visible{outline-color:var(--gold)}
+.lt-dawn{background:linear-gradient(180deg,#0C2630 0%,#33525A 30%,#C7B595 66%,#EDE0D6 84%,#F8F4F8 100%)}
