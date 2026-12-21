@@ -11,6 +11,9 @@ https://www.doulaledger.ca/  /doula-ledger/  200!
 /lantern/app  https://lantern.glideos.app/?lang=en  302!
 # Each page asks the app to open in its language (the app remembers the choice on that phone).
 /lantern/fr/app  https://lantern.glideos.app/?lang=fr  302!
+# Anonymous daily visit count: the Lantern pages post "this page was opened" here, and Netlify passes it to the app
+# (same address as the page, so the security policy in _headers needs no change). Remove the line to stop counting.
+/lantern/count  https://lantern.glideos.app/app-api/visit  200
 
 # Spreadsheet cleanup: every "Get it cleaned" button goes to /spreadsheet-cleanup/pay/.
 # Until the Stripe payment link exists, that page asks people to book by email.
