@@ -39,7 +39,7 @@ body.hp{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(
 .hp-menu{display:none;position:relative}
 .hp-menu summary{list-style:none;cursor:pointer;min-height:44px;display:inline-flex;align-items:center;padding:0 18px;border:1.5px solid rgba(255,255,255,.5);border-radius:999px;font-weight:700}
 .hp-menu summary::-webkit-details-marker{display:none}
-.hp-menu-panel{position:absolute;right:0;top:calc(100% + 10px);z-index:10;width:min(280px,calc(100vw - 40px));background:var(--card);color:var(--ink);border-radius:18px;padding:10px 18px 16px;display:flex;flex-direction:column;box-shadow:0 24px 48px -20px rgba(0,0,0,.5)}
+.hp-menu-panel{position:absolute;right:0;top:calc(100% + 14px);max-height:calc(100dvh - 92px);overflow-y:auto;z-index:10;width:min(280px,calc(100vw - 40px));background:var(--card);color:var(--ink);border-radius:18px;padding:10px 18px 16px;display:flex;flex-direction:column;box-shadow:0 24px 48px -20px rgba(0,0,0,.5)}
 .hp-menu-panel a{border-bottom:1px solid var(--line-soft);font-weight:600}
 .hp-menu-panel .hp-pill{border:0;justify-content:center;margin-top:12px}
 .hp-menu-panel .hp-pill:hover{background:var(--gold-deep)}
@@ -178,6 +178,7 @@ body.hp{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(
 }
 @media (max-width:520px){
   .hp-nav{padding-top:10px;padding-bottom:10px}
+  .hp-menu-panel{top:calc(100% + 10px)}
   .hp-ask{padding:20px}
   .hp-busy{padding:24px 22px 20px}
   .hp-btn{width:100%}

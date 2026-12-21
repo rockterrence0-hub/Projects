@@ -506,7 +506,7 @@ main.dl .ledger-hero{grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr)}
 @keyframes d-buzz{0%,100%{translate:0 0}20%{translate:-4px 0}40%{translate:4px 0}60%{translate:-3px 0}80%{translate:3px 0}}
 @media (max-width:860px){
   .day{grid-template-columns:1fr;--ph:min(56vh,500px)}
-  .day-stage{top:64px;z-index:3;background:var(--surface);padding-bottom:10px;box-shadow:0 12px 16px -12px rgba(44,56,68,.15)}
+  .day-stage{top:68px;z-index:3;background:var(--surface);padding-bottom:10px;box-shadow:0 12px 16px -12px rgba(44,56,68,.15)}
   .day-cap{display:none}
   .day-toggle{display:none}
   .day-steps{gap:0}
@@ -869,6 +869,8 @@ main.dl .dark :focus-visible{outline-color:var(--gold)}
 .bubble.in{background:#55325F;color:#F7F0F9}
 footer :focus-visible{outline-color:var(--gold)}
 @media (max-width:1080px){.menu-panel :focus-visible{outline-color:var(--plum)}}
+/* phone menu inside the pinned bar: below it, and scrolls on short screens */
+.menu-panel{top:calc(100% + 12px);max-height:calc(100dvh - 92px);overflow-y:auto}
 main.dl .day-toggle:focus-visible,main.dl .day-steps button:focus-visible{outline-color:var(--ember-deep)}
 .contact .btn-line{border-color:rgba(34,17,42,.45)}
 .vid-toggle:focus-visible{outline-color:var(--gold)}
