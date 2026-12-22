@@ -23,9 +23,9 @@ https://www.doulaledger.ca/  /doula-ledger/  200!
 
 # Digital business card: "Order my card" buttons go to /digital-business-card/pay/, "Add team members" to /pay-team/
 # and the $349 signature motion order to /pay-motion/.
-# Until the Stripe payment links exist, those pages ask people to order by email. When Terry makes the links in the
-# Basalta Stripe account (after-payment page: https://basalta.ca/digital-business-card/thanks/), paste each URL in place
-# of its STRIPE_LINK_... placeholder and remove the "# " in front of the line.
-# /digital-business-card/pay  STRIPE_LINK_CARD_249  302!
-# /digital-business-card/pay-team  STRIPE_LINK_TEAM_79  302!
-# /digital-business-card/pay-motion  STRIPE_LINK_MOTION_349  302!
+# Stripe payment links in the Basalta Stripe account (made 2026-12-22): $249 card, $79 extra team card (quantity 1 to 10),
+# $349 card with signature motion; each returns to https://basalta.ca/digital-business-card/thanks/ after payment.
+# If a link is ever turned off, put "# " in front of its line and its page asks people to order by email again.
+/digital-business-card/pay  https://buy.stripe.com/dRmeVcak22JwbsW4cY7EQ01  302!
+/digital-business-card/pay-team  https://buy.stripe.com/dRmdR8eAifwidB44cY7EQ03  302!
+/digital-business-card/pay-motion  https://buy.stripe.com/5kQcN4fEm3NAaoS5h27EQ02  302!
