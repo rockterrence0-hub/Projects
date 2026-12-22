@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3D1E45">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site.css">
+<title>Payment received: send your card details | Basalta</title>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="/" aria-label="Basalta home">
+      <img src="/assets/brand/basalta-mark-on-plum.svg" alt="" width="40" height="40">
+      <span class="brand-word">basalta</span>
+    </a>
+  </div>
+</header>
+<main id="main">
+<section class="section">
+  <div class="wrap sc-intake">
+    <div>
+      <p class="kicker">Digital business card, by Basalta</p>
+      <h1 style="font-size:clamp(40px,5.6vw,64px);line-height:1.02;letter-spacing:-0.025em;margin-top:10px">Thank you. Now tell me what goes on your card.</h1>
+      <p class="lede" style="margin-top:18px">Stripe emails your receipt to the address you paid with. One last step, then the work is mine.</p>
+      <ol class="clean sc-steps">
+        <li><span class="n done">✓</span><span><b>Paid.</b> Your card, with the first year of hosting and updates.</span></li>
+        <li><span class="n">2</span><span><b>Send your details</b> with the form on this page. Use the same email you paid with so I can match them up.</span></li>
+        <li><span class="n">3</span><span><b>Get your draft</b> within 3 business days, then one round of changes before it goes live with your QR code files.</span></li>
+      </ol>
+      <p class="contact-alt">Adding team members, files too large or something not working? Email <a href="mailto:hello@basalta.ca?subject=My%20digital%20business%20card%20details">hello@basalta.ca</a>.</p>
+    </div>
+    <form class="form" name="card" method="POST" action="/digital-business-card/received/" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="card">
+      <p class="hp"><label>Leave this empty <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <div class="form-row">
+        <div class="field"><label for="d-name">Name for the card</label><input type="text" id="d-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="d-title">Title <span class="opt">(optional)</span></label><input type="text" id="d-title" name="title" autocomplete="organization-title" placeholder="Owner, Doula, Lead plumber…"></div>
+      </div>
+      <div class="form-row">
+        <div class="field"><label for="d-business">Business</label><input type="text" id="d-business" name="business" autocomplete="organization" required></div>
+        <div class="field"><label for="d-email">Email you paid with</label><input id="d-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="form-row">
+        <div class="field"><label for="d-phone">Phone for the card <span class="opt">(optional)</span></label><input id="d-phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="field"><label for="d-card-email">Email for the card <span class="opt">(if different)</span></label><input id="d-card-email" name="card_email" type="email"></div>
+      </div>
+      <div class="field"><label for="d-links">Website, booking link and social pages <span class="opt">(optional)</span></label><textarea id="d-links" name="links" aria-describedby="d-links-hint"></textarea><span class="hint" id="d-links-hint">One link per line.</span></div>
+      <div class="form-row">
+        <div class="field"><label for="d-logo">Logo <span class="opt">(optional)</span></label><input id="d-logo" name="logo" type="file" accept=".png,.jpg,.jpeg,.svg,.pdf,.webp"></div>
+        <div class="field"><label for="d-photo">Photo of you <span class="opt">(optional)</span></label><input id="d-photo" name="photo" type="file" accept=".png,.jpg,.jpeg,.webp,.heic"></div>
+      </div>
+      <p class="hint" style="margin-top:-6px">Up to 8 MB for both files together. Bigger files can come by email.</p>
+      <div class="field"><label for="d-message">Anything else? <span class="opt">(optional)</span></label><textarea id="d-message" name="message" aria-describedby="d-message-hint"></textarea><span class="hint" id="d-message-hint">Colours you like, a line about what you do, or where you’ll hand the card out.</span></div>
+      <button class="btn btn-dark" type="submit">Send my details</button>
+      <p class="form-note">I use your details and files only to make and look after your card. See the <a href="/privacy/">privacy policy</a>.</p>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="/"><img src="/assets/brand/basalta-mark-on-plum.svg" alt="" width="32" height="32"><span class="brand-word">basalta</span></a>
+      <p>Simple tools for businesses that look after people.</p>
+    </div>
+    <address>Basalta, Terrence Rock, sole proprietor<br>15-75 Bayly St W #3020, Ajax, Ontario, L1S 7K7, Canada<br><a href="mailto:hello@basalta.ca">hello@basalta.ca</a></address>
+    <nav aria-label="Footer"><a href="/">Custom business apps</a><a href="/digital-business-card/">Digital business card</a><a href="/privacy/">Privacy policy</a></nav>
+  </div>
+</footer>
+</body>
+</html>
