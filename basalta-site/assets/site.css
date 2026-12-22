@@ -953,3 +953,22 @@ main.dl .day-toggle:focus-visible,main.dl .day-steps button:focus-visible{outlin
   .dc-tick{width:26px;height:26px}
   .dc-price{padding:26px 22px}
 }
+/* sample cards band */
+.dc-move{background:var(--plum);color:#fff}
+.dc-move .lede{color:var(--mist)}
+.dc-move-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.dc-move .head{margin-bottom:0}
+.dc-fine{font-size:15px;color:var(--mist-2)}
+.dc-samples{display:grid;gap:14px}
+.dc-sample{display:flex;align-items:center;gap:16px;min-height:88px;padding:16px 48px 16px 16px;border-radius:22px;position:relative;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.12);transition:transform .2s,border-color .2s}
+.dc-sample::after{content:"";position:absolute;right:24px;top:50%;width:10px;height:10px;border:solid currentColor;border-width:2px 2px 0 0;transform:translateY(-50%) rotate(45deg);opacity:.8}
+.dc-sample:hover{transform:translateY(-2px);border-color:var(--gold)}
+.dc-sample b{display:block;font:700 19px/1.25 var(--serif);letter-spacing:-0.01em}
+.dc-sample span span{display:block;font-size:15px;color:var(--mist)}
+.dc-sample.s1{background:linear-gradient(135deg,#2A4B40,#0F211C)}
+.dc-sample.s2{background:linear-gradient(135deg,#17384D,#091822)}
+.dc-sw{flex:none;display:grid;place-items:center;width:56px;height:56px;border-radius:50%;font:800 21px/1 var(--serif);letter-spacing:-0.03em}
+.s1 .dc-sw{background:radial-gradient(circle at 35% 30%,#F6E7C4,#E8C98A);color:#1B2A24}
+.s2 .dc-sw{background:radial-gradient(circle at 35% 30%,#F1FCB8,#D9F24A);color:#14220A}
+.dc-move :focus-visible{outline-color:var(--gold)}
+@media (max-width:860px){.dc-move-grid{grid-template-columns:1fr}}
