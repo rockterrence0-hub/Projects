@@ -266,3 +266,28 @@ body.hp{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(
 .ck-consent{display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.45;cursor:pointer;min-height:44px}
 .ck-consent input{flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:var(--plum)}
 @media (prefers-color-scheme:dark){.ck-consent input{accent-color:#F3C24F}}
+
+/* Digital business card band (home) */
+.hp-cards{position:relative;overflow:hidden;background:radial-gradient(55% 70% at 80% 40%,rgba(243,194,79,.16),transparent 70%),linear-gradient(165deg,#4A2554 0%,var(--plum) 45%,var(--plum-deep) 100%);color:#FFFFFF;padding:clamp(64px,9vw,112px) 0}
+.hp-cards::before{content:"";position:absolute;inset:0;opacity:.5;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='96' viewBox='0 0 56 96'%3E%3Cpath fill='none' stroke='%23F3C24F' stroke-opacity='.18' stroke-width='1' d='M28 0 56 16v32L28 64 0 48V16zM28 64v32M0 48l-28 16M56 48l28 16'/%3E%3C/svg%3E");-webkit-mask:radial-gradient(45% 75% at 78% 45%,#000,transparent 75%);mask:radial-gradient(45% 75% at 78% 45%,#000,transparent 75%)}
+.hp-cards-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(36px,6vw,88px);align-items:center}
+.hp-new{margin:0 0 18px;display:inline-flex;background:rgba(243,194,79,.16);color:var(--gold);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px}
+.hp-cards h2{margin:0 0 18px;font:700 clamp(32px,4vw,52px)/1.06 var(--display);letter-spacing:-0.025em;max-width:13em}
+.hp-cards h2 span{color:var(--gold)}
+.hp-cards-copy>p:not(.hp-new):not(.hp-cards-price){margin:0;max-width:34em;color:var(--lilac);font-size:18px}
+.hp-cards-price{margin:26px 0 0;color:var(--lilac-2)}
+.hp-cards-price b{display:block;font:800 clamp(30px,3vw,38px)/1.1 var(--display);color:#FFFFFF}
+.hp-cards-row{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.hp-cards .hp-textlink{color:#FFFFFF;font-size:16px}
+.hp-cards .hp-btn-gold{background:var(--gold);color:var(--on-gold)!important}
+.hp-cards .hp-btn-gold:hover{background:#FFFFFF}
+.hp-cards-phone{justify-self:center;display:block;width:min(300px,100%);padding:10px;border-radius:44px;background:#170B1C;box-shadow:0 0 0 1px rgba(255,255,255,.12) inset,0 50px 90px -40px rgba(0,0,0,.8),0 0 70px -10px rgba(243,194,79,.28);transform:rotate(2.5deg);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.hp-cards-phone img{width:100%;border-radius:34px}
+.hp-cards-phone:hover{transform:rotate(0deg) translateY(-4px)}
+.hp-cards-phone:focus-visible{outline-offset:6px;border-radius:44px}
+@media (prefers-reduced-motion:reduce){.hp-cards-phone{transition:none}}
+@media (max-width:860px){
+  .hp-cards-grid{grid-template-columns:1fr}
+  .hp-cards-phone{width:min(260px,72vw)}
+}
+@media (max-width:520px){.hp-cards-row .hp-btn{width:100%}}
