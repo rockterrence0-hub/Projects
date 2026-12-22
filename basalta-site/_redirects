@@ -24,6 +24,6 @@ https://www.doulaledger.ca/  /doula-ledger/  200!
 # Digital business card: "Order my card" buttons go to /digital-business-card/pay/ and "Add team members" to /pay-team/.
 # Until the Stripe payment links exist, those pages ask people to order by email. When Terry makes the links in the
 # Basalta Stripe account (after-payment page: https://basalta.ca/digital-business-card/thanks/), paste each URL in place
-# of STRIPE_LINK and remove the "# " in front of the line.
+# of its STRIPE_LINK_... placeholder and remove the "# " in front of the line.
 # /digital-business-card/pay  STRIPE_LINK_CARD_249  302!
 # /digital-business-card/pay-team  STRIPE_LINK_TEAM_79  302!
