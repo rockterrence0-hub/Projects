@@ -972,3 +972,6 @@ main.dl .day-toggle:focus-visible,main.dl .day-steps button:focus-visible{outlin
 .s2 .dc-sw{background:radial-gradient(circle at 35% 30%,#F1FCB8,#D9F24A);color:#14220A}
 .dc-move :focus-visible{outline-color:var(--gold)}
 @media (max-width:860px){.dc-move-grid{grid-template-columns:1fr}}
+.dc-plus{margin-top:2px;font-size:15px;line-height:1.5;color:#F3EAF5}
+.dc-plus b{color:var(--gold)}
+.dc-plus a{color:#fff;font-weight:700;display:inline-flex;align-items:center;min-height:44px}
