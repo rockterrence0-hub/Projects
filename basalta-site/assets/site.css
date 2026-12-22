@@ -948,7 +948,7 @@ main.dl .day-toggle:focus-visible,main.dl .day-steps button:focus-visible{outlin
   .dc-qr-tile{width:70px;height:70px}
   .dc-qr-mark{width:22px;height:22px}.dc-qr-mark img{width:17px;height:17px}
   .dc-qr-tx{font-size:11px}
-  .dc-toast{top:21%;padding:9px 11px 9px 9px;font-size:11.5px}
+  .dc-toast{top:auto;bottom:29%;padding:9px 11px 9px 9px;font-size:11.5px}
   .dc-toast b{font-size:12.5px}
   .dc-tick{width:26px;height:26px}
   .dc-price{padding:26px 22px}
