@@ -6,7 +6,7 @@
   const say = t => { note.textContent = t; clearTimeout(say.t); say.t = setTimeout(() => { note.textContent = ''; }, 4500); };
   const play = () => { card.classList.remove('play'); void card.offsetWidth; card.classList.add('play'); };
   if (!still.matches) { play(); replay.hidden = false; }
-  replay.addEventListener('click', play);
+  replay.addEventListener('click', () => { play(); say('Playing the card again.'); });
   const save = document.querySelector('.save');
   save.addEventListener('click', () => {
     save.classList.add('done');

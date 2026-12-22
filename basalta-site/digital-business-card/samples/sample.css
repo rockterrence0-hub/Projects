@@ -58,6 +58,7 @@ body{margin:0;min-height:100vh;min-height:100dvh;background:var(--page);color:#f
 
 .note{min-height:22px;margin:12px 0 0;text-align:center;color:var(--acc);font-weight:600;font-size:15px}
 .foot{margin:12px 0 0;padding-top:12px;border-top:1px solid var(--line);text-align:center;color:var(--soft);font-size:13px}
+@supports not (color:light-dark(#fff,#000)){.s-willow{--page:#E7EFE9}.s-bright{--page:#E6ECF1}.flag{color:#22302B}}
 button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 .flag a:focus-visible{outline-color:currentColor}
 
@@ -68,7 +69,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset
   .play .d2{animation-delay:.25s}.play .d3{animation-delay:.45s}
   .play .pop{transform-box:fill-box;transform-origin:center;animation:pop .45s cubic-bezier(.2,.8,.3,1.3) both}
   .play .p1{animation-delay:.7s}.play .p2{animation-delay:.8s}.play .p3{animation-delay:.9s}.play .p4{animation-delay:1s}.play .p5{animation-delay:1.1s}.play .p6{animation-delay:1.2s}
-  .play .glow{animation:glow 1s ease-out 1.05s both}
+  .play .glow{animation:glow .9s ease-out 1.05s both}
   .play .mono{animation:mono .6s cubic-bezier(.2,.8,.3,1.2) .15s both}
   .play .up{animation:up .5s cubic-bezier(.2,.7,.2,1) both}
   .play .u1{animation-delay:.35s}.play .u2{animation-delay:.45s}.play .u3{animation-delay:.55s}.play .u4{animation-delay:.7s}.play .u5{animation-delay:.8s}.play .u6{animation-delay:.9s}.play .u7{animation-delay:1s}
