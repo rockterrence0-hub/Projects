@@ -970,6 +970,8 @@ main.dl .day-toggle:focus-visible,main.dl .day-steps button:focus-visible{outlin
 .dc-sw{flex:none;display:grid;place-items:center;width:56px;height:56px;border-radius:50%;font:800 21px/1 var(--serif);letter-spacing:-0.03em}
 .s1 .dc-sw{background:radial-gradient(circle at 35% 30%,#F6E7C4,#E8C98A);color:#1B2A24}
 .s2 .dc-sw{background:radial-gradient(circle at 35% 30%,#F1FCB8,#D9F24A);color:#14220A}
+.dc-sample.s3{background:linear-gradient(135deg,#4A2554,#2C1433)}
+.s3 .dc-sw{background:radial-gradient(circle at 35% 30%,#FFE39A,#F3C24F);color:#22112A}
 .dc-move :focus-visible{outline-color:var(--gold)}
 @media (max-width:860px){.dc-move-grid{grid-template-columns:1fr}}
 .dc-plus{margin-top:2px;font-size:15px;line-height:1.5;color:#F3EAF5}
