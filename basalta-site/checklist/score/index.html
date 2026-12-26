@@ -61,15 +61,22 @@
   <div class="hp-wrap ck-tool" data-ck>
     <fieldset class="ck-list">
       <legend class="ck-legend">Tick what sounds familiar</legend>
-        <label class="ck-row"><input type="checkbox"><span class="ck-box" aria-hidden="true"></span><span class="ck-text"><b>You do it after hours.</b> The day goes to the people you serve, so this waits for the evening or the weekend.</span></label>
-        <label class="ck-row"><input type="checkbox"><span class="ck-box" aria-hidden="true"></span><span class="ck-text"><b>You type the same details twice.</b> A name goes from a form to a spreadsheet, then to an invoice, a calendar or a text, by hand.</span></label>
-        <label class="ck-row"><input type="checkbox"><span class="ck-box" aria-hidden="true"></span><span class="ck-text"><b>You chase people for it.</b> Late payments, missing forms, “can you confirm tomorrow?” messages.</span></label>
-        <label class="ck-row"><input type="checkbox"><span class="ck-box" aria-hidden="true"></span><span class="ck-text"><b>It lives in your head.</b> If you were off sick for a week, nobody else could do it.</span></label>
-        <label class="ck-row"><input type="checkbox"><span class="ck-box" aria-hidden="true"></span><span class="ck-text"><b>You can’t do it where the work happens.</b> It needs your laptop, but you’re at a client’s door, in a car or at a hospital.</span></label>
+        <label class="ck-row"><input type="checkbox" value="hours"><span class="ck-box" aria-hidden="true"></span><span class="ck-text"><b>You do it after hours.</b> The day goes to the people you serve, so this waits for the evening or the weekend.</span></label>
+        <label class="ck-row"><input type="checkbox" value="twice"><span class="ck-box" aria-hidden="true"></span><span class="ck-text"><b>You type the same details twice.</b> A name goes from a form to a spreadsheet, then to an invoice, a calendar or a text, by hand.</span></label>
+        <label class="ck-row"><input type="checkbox" value="chase"><span class="ck-box" aria-hidden="true"></span><span class="ck-text"><b>You chase people for it.</b> Late payments, missing forms, “can you confirm tomorrow?” messages.</span></label>
+        <label class="ck-row"><input type="checkbox" value="head"><span class="ck-box" aria-hidden="true"></span><span class="ck-text"><b>It lives in your head.</b> If you were off sick for a week, nobody else could do it.</span></label>
+        <label class="ck-row"><input type="checkbox" value="where"><span class="ck-box" aria-hidden="true"></span><span class="ck-text"><b>You can’t do it where the work happens.</b> It needs your laptop, but you’re at a client’s door, in a car or at a hospital.</span></label>
     </fieldset>
 
+    <div class="ck-side">
     <div class="ck-result" aria-live="polite">
+      <div class="ck-band ck-band-start" data-band="start">
+        <h2>Start with the first one that sounds familiar.</h2>
+        <p>Your score builds here as you tick, with one honest suggestion for what to do next.</p>
+        <p class="ck-none">None of them? Then that task is under control. Keep doing what you’re doing.</p>
+      </div>
       <p class="ck-count"><b data-ck-count>0</b> of 5</p>
+      <p class="ck-pips" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></p>
       <div class="ck-band" data-band="low">
         <h2>0 or 1: that task is under control.</h2>
         <p>Keep doing what you’re doing. If it creeps into your evenings later, come back and tick again.</p>
@@ -79,12 +86,28 @@
         <h2>2 or 3: one small change would help.</h2>
         <p>Often it’s a saved reply for the question you answer most, a booking link instead of trading messages, or a tidier spreadsheet. If one messy spreadsheet is the snag, the $199 cleanup is a small first step.</p>
         <a class="hp-btn" href="/spreadsheet-cleanup/">See the $199 cleanup</a>
+        <a class="hp-textlink" href="/#contact" data-ck-tell>Or tell me about the task</a>
       </div>
       <div class="ck-band" data-band="high">
         <h2>4 or 5: a simple tool would give you those evenings back.</h2>
         <p>That’s the work I do. Tell me about the task and I’ll reply within a day with an honest answer on whether a tool would help, and a fixed price before I build anything.</p>
-        <a class="hp-btn hp-btn-gold" href="/#contact">Tell me about the task</a>
+        <a class="hp-btn hp-btn-gold" href="/#contact" data-ck-tell>Tell me about the task</a>
+        <p class="ck-carry">What you ticked goes into the message for you. You can change it before you send it.</p>
       </div>
+    </div>
+
+    <form class="hp-form ck-copy" id="email" method="POST" action="https://book-a-call-basalta.glideos.app/app-api/checklist/signup">
+      <h2 class="ck-copy-t">Want a copy in your inbox?</h2>
+      <p class="ck-copy-p">I’ll email you the checklist to keep, then three short notes over the next week on getting those evenings back. It’s free, and your ticks aren’t sent with it.</p>
+      <p class="hp-hp"><label>Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label></p>
+      <div class="hp-row">
+        <div class="hp-field"><label for="m-first">First name <span class="ck-opt">(optional)</span></label><input type="text" id="m-first" name="first_name" autocomplete="given-name" maxlength="60"></div>
+        <div class="hp-field"><label for="m-email">Email</label><input id="m-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <label class="ck-consent"><input type="checkbox" name="consent" value="yes" required><span>Yes, email me the checklist, plus three short follow-up emails from Terry at Basalta over the next week. I can unsubscribe any time.</span></label>
+      <button class="hp-btn ck-copy-b" type="submit">Email me the checklist</button>
+      <p class="hp-note">Sent by Basalta, Terrence Rock, from terrence.rock@basalta.ca. See the <a href="/privacy/">privacy policy</a>.</p>
+    </form>
     </div>
   </div>
 </section>

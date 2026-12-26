@@ -9,6 +9,9 @@ EMAIL;TYPE=INTERNET,WORK:terrence.rock@basalta.ca
 URL;TYPE=WORK:https://basalta.ca/
 item1.URL:https://book-a-call-basalta.glideos.app/
 item1.X-ABLabel:Book a call
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/terrence-rock/
+item2.URL:https://www.linkedin.com/in/terrence-rock/
+item2.X-ABLabel:LinkedIn
 ADR;TYPE=WORK:;;;Ajax;ON;;Canada
 NOTE:Simple apps for service businesses. Book a call: https://book-a-call-b
  asalta.glideos.app/

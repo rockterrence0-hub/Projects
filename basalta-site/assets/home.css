@@ -291,3 +291,32 @@ body.hp{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(
   .hp-cards-phone{width:min(260px,72vw)}
 }
 @media (max-width:520px){.hp-cards-row .hp-btn{width:100%}}
+
+/* Checklist score (2026-12-24): invitation first, five pips, and the email copy beside the result */
+.ck-side{display:flex;flex-direction:column;gap:18px;min-width:0}
+.ck-side .ck-result{position:static}
+.ck-band-start{display:none}
+.ck-live[data-show="start"] .ck-band-start{display:flex;border-top:0;padding-top:0}
+.ck-band-start h2{font-size:27px;line-height:1.15;letter-spacing:-0.015em}
+.ck-band .ck-none{font-size:15px;color:var(--lilac-2);border-top:1px solid rgba(255,255,255,.2);padding-top:12px}
+.ck-live[data-show="start"] .ck-count{display:none}
+.ck-pips{display:none;gap:7px;margin:0}
+.ck-live .ck-pips{display:flex}
+.ck-pips i{flex:1;height:8px;border-radius:99px;background:rgba(255,255,255,.2);position:relative;overflow:hidden}
+.ck-pips i::after{content:"";position:absolute;inset:0;border-radius:inherit;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.3,.7,.2,1)}
+.ck-live[data-n="1"] .ck-pips i:nth-child(-n+1)::after,.ck-live[data-n="2"] .ck-pips i:nth-child(-n+2)::after,.ck-live[data-n="3"] .ck-pips i:nth-child(-n+3)::after,.ck-live[data-n="4"] .ck-pips i:nth-child(-n+4)::after,.ck-live[data-n="5"] .ck-pips i::after{transform:none}
+.ck-carry{display:none}
+.ck-live .ck-carry{display:block}
+.ck-band .ck-carry{font-size:15px;color:var(--lilac-2)}
+.ck-copy{border:1.5px solid var(--line);gap:14px;padding:24px}
+.ck-copy-t{margin:0;font:700 21px/1.25 var(--display)}
+.ck-copy-p{margin:0;color:var(--muted);font-size:16px;line-height:1.5}
+/* no result yet, no email question yet (without the script the form always shows) */
+.ck-live[data-show="start"] .ck-copy{display:none}
+@media (prefers-reduced-motion:reduce){.ck-pips i::after{transition:none}}
+
+/* Message form filled in from the checklist */
+.hp-from{margin:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 14px;background:var(--tint);border-radius:12px;padding:4px 14px;font-size:15px;color:var(--ink)}
+.hp-from[hidden]{display:none}
+.hp-from button{min-height:44px;padding:0 4px;border:0;background:none;color:inherit;font:700 15px/1 var(--body);text-decoration:underline;text-decoration-color:var(--gold-deep);text-decoration-thickness:2px;text-underline-offset:4px;cursor:pointer}
+@media (prefers-color-scheme:dark){.hp-from{background:#3A2844}}

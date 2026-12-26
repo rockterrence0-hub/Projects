@@ -6,6 +6,7 @@
   --plum:#3D1E45; --plum-deep:#2C1433; --ink:#22112A;
   --gold:#F3C24F; --gold-deep:#E0A91F; --on-gold:#22112A;
   --lilac:#E6D6EC; --soft:#CDBBD6;
+  --lk:var(--gold); --lk-face:#43214E; /* icon links: /assets/card-links.css */
   --page:#EFE5F1; --pat:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='96' viewBox='0 0 56 96'%3E%3Cpath fill='none' stroke='%23D9C6DF' stroke-width='1' d='M28 0 56 16v32L28 64 0 48V16zM28 64v32M0 48l-28 16M56 48l28 16'/%3E%3C/svg%3E");
   --display:'Bricolage Grotesque',system-ui,sans-serif; --body:'Hanken Grotesk',system-ui,sans-serif;
 }
@@ -72,16 +73,6 @@ body{margin:0;min-height:100vh;min-height:100dvh;background:var(--page);color:#F
 .cd-save:hover{background:#FFD978}
 .cd-save:active{transform:translateY(1px)}
 
-.cd-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.cd-list a{display:flex;align-items:center;gap:14px;min-height:64px;padding:10px 44px 10px 12px;border-radius:18px;position:relative;
-  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);color:#FFFFFF;text-decoration:none;transition:background .15s,border-color .15s}
-.cd-list a::after{content:"";position:absolute;right:20px;top:50%;width:9px;height:9px;border:solid var(--soft);border-width:2px 2px 0 0;transform:translateY(-50%) rotate(45deg);opacity:.7}
-.cd-list a:hover{background:rgba(255,255,255,.11);border-color:rgba(243,194,79,.35)}
-.cd-ic{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:rgba(243,194,79,.14);color:var(--gold)}
-.cd-ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.cd-tx{display:grid;gap:1px}
-.cd-tx b{font:700 16px/1.25 var(--body)}
-.cd-tx span{color:var(--soft);font-size:15px;line-height:1.3;overflow-wrap:anywhere}
 
 .cd-qr{display:flex;align-items:center;gap:18px;margin-top:16px;padding:16px;border-radius:22px;background:rgba(0,0,0,.18);border:1px solid rgba(255,255,255,.07)}
 .cd-qr-tile{position:relative;overflow:hidden;flex:none;width:132px;height:132px;padding:6px;border-radius:16px;background:#FFFFFF}
@@ -110,12 +101,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
   .cd-role{margin-top:4px}
   .cd-line{margin:8px auto 0;max-width:32ch;font-size:15px;line-height:1.4}
   .cd-save{min-height:48px;margin:12px 0 8px;font-size:16px}
-  .cd-list{gap:6px}
-  .cd-list a{min-height:46px;padding:5px 40px 5px 6px;gap:12px;border-radius:14px}
-  .cd-ic{width:34px;height:34px;border-radius:10px}
-  .cd-ic svg{width:19px;height:19px}
-  .cd-tx b{font-size:15px;line-height:1.2}
-  .cd-tx span{font-size:14px;line-height:1.25}
   .cd-qr{flex-direction:row;text-align:left;margin-top:10px;padding:10px;gap:14px;border-radius:18px}
   .cd-qr-tile{width:76px;height:76px;padding:4px;border-radius:12px}
   .cd-qr-mark{width:20px;height:20px;border-radius:5px}
@@ -145,15 +130,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
   .go .cd-line{animation:cd-soft .7s cubic-bezier(.2,.7,.2,1) .72s both}
   .go .cd-save{animation:cd-up .55s cubic-bezier(.2,.7,.2,1.2) .85s both}
   .go .cd-save::after{animation:cd-sheen .9s ease-in-out 1.65s both}
-  .go .cd-list li{animation:cd-row .5s cubic-bezier(.2,.7,.2,1) both}
-  .go .cd-list li:nth-child(1){animation-delay:1s}.go .cd-list li:nth-child(2){animation-delay:1.07s}
-  .go .cd-list li:nth-child(3){animation-delay:1.14s}.go .cd-list li:nth-child(4){animation-delay:1.21s}
-  .go .cd-ic{animation:cd-pop .45s cubic-bezier(.2,.8,.3,1.4) both}
-  .go .cd-list li:nth-child(1) .cd-ic{animation-delay:1.1s}.go .cd-list li:nth-child(2) .cd-ic{animation-delay:1.17s}
-  .go .cd-list li:nth-child(3) .cd-ic{animation-delay:1.24s}.go .cd-list li:nth-child(4) .cd-ic{animation-delay:1.31s}
-  .go .cd-ic svg *{stroke-dasharray:1;animation:cd-draw .6s ease-out both}
-  .go .cd-list li:nth-child(1) .cd-ic svg *{animation-delay:1.18s}.go .cd-list li:nth-child(2) .cd-ic svg *{animation-delay:1.25s}
-  .go .cd-list li:nth-child(3) .cd-ic svg *{animation-delay:1.32s}.go .cd-list li:nth-child(4) .cd-ic svg *{animation-delay:1.39s}
   .go .cd-qr{animation:cd-up .55s cubic-bezier(.2,.7,.2,1) 1.28s both}
   .go .cd-qr-tile>img{animation:cd-print .8s cubic-bezier(.45,.05,.4,1) 1.45s both}
   .go .cd-qr-tile::after{content:"";position:absolute;left:0;right:0;top:0;height:14px;margin-top:-7px;opacity:0;pointer-events:none;
@@ -165,8 +141,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
   /* after the opening: a very slow turn of the gold ring's highlight */
   .cd-photo::before{animation:cd-turn 40s linear infinite}
   .go .cd-photo::before{animation:cd-fade .45s ease-out .85s both,cd-turn 40s linear 1.3s infinite}
-  .cd-list a{transition:background .15s,border-color .15s,transform .12s}
-  .cd-list a:active{transform:scale(.985)}
   .cd-save.saved .cd-tick path{stroke-dasharray:1;animation:cd-draw .4s ease-out both}
 
   @keyframes cd-in{from{opacity:0;transform:translateY(28px) rotateX(9deg) scale(.96)}}
@@ -183,7 +157,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
   @keyframes cd-shine{from{background-position:100% 0}to{background-position:0 0}}
   @keyframes cd-soft{from{opacity:0;transform:translateY(8px);filter:blur(6px)}to{filter:blur(0)}}
   @keyframes cd-sheen{from{transform:translateX(-110%)}to{transform:translateX(110%)}}
-  @keyframes cd-row{from{opacity:0;transform:translate(-10px,10px)}}
   @keyframes cd-pop{from{opacity:0;transform:scale(.4)}}
   @keyframes cd-print{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
   @keyframes cd-scan{0%{opacity:0;top:0}10%{opacity:1}90%{opacity:1}100%{opacity:0;top:100%}}

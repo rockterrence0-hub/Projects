@@ -24,38 +24,71 @@
 <section class="section">
   <div class="wrap sc-intake">
     <div>
-      <p class="kicker">Digital business card, by Basalta</p>
+      <p class="kicker">Your digital card, by Basalta</p>
       <h1 style="font-size:clamp(40px,5.6vw,64px);line-height:1.02;letter-spacing:-0.025em;margin-top:10px">Thank you. Now tell me what goes on your card.</h1>
       <p class="lede" style="margin-top:18px">Stripe emails your receipt to the address you paid with. One last step, then the work is mine.</p>
       <ol class="clean sc-steps">
         <li><span class="n done">✓</span><span><b>Paid.</b> Your card, with the first year of hosting and updates.</span></li>
         <li><span class="n">2</span><span><b>Send your details</b> with the form on this page. Use the same email you paid with so I can match them up.</span></li>
-        <li><span class="n">3</span><span><b>Get your draft</b> within 3 business days, then one round of changes before it goes live with your QR code files.</span></li>
+        <li><span class="n">3</span><span><b>Get your draft</b> within 3 business days, then one round of changes<span class="only-personal"> to your details</span> before it goes live with your QR code files.</span></li>
       </ol>
       <p class="contact-alt">Adding team members, files too large or something not working? Email <a href="mailto:hello@basalta.ca?subject=My%20digital%20business%20card%20details">hello@basalta.ca</a>.</p>
     </div>
     <form class="form" name="card" method="POST" action="/digital-business-card/received/" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field">
       <input type="hidden" name="form-name" value="card">
       <p class="hp"><label>Leave this empty <input type="text" name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <p class="tc-from" data-card-from hidden><span>Filled in from the card you tried. Change anything you like.</span> <button type="button">Clear it</button></p>
+      <fieldset class="d-kind"><legend>Which card did you order?</legend><div>
+        <label><input type="radio" name="card_type" value="Business" required><svg class="dc-who" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v10h16V10M3 10l2-6h14l2 6zM10 20v-5h4v5"/></svg><span><b>Business card</b><small>$249 or $349</small></span></label>
+        <label><input type="radio" name="card_type" value="Personal" required><svg class="dc-who" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.500 20.500c0-3.900 3.400-6.500 7.500-6.500s7.500 2.600 7.500 6.500"/></svg><span><b>Personal card</b><small>$99</small></span></label>
+      </div></fieldset>
+      <div class="form-row only-personal">
+        <div class="field"><label for="d-card_colour">Colour</label><select id="d-card_colour" name="card_colour"><option value="">Choose one for me</option><option>Forest and sand</option><option>Midnight and lime</option><option>Plum and gold</option><option>Wine and blush</option><option>Slate and copper</option><option>Teal and coral</option></select></div>
+        <div class="field"><label for="d-card_opening">Opening</label><select id="d-card_opening" name="card_opening"><option value="">Choose one for me</option><option>Soft rise</option><option>Growing branch</option><option>Circuit</option><option>Honeycomb</option></select></div>
+      </div>
       <div class="form-row">
         <div class="field"><label for="d-name">Name for the card</label><input type="text" id="d-name" name="name" autocomplete="name" required></div>
-        <div class="field"><label for="d-title">Title <span class="opt">(optional)</span></label><input type="text" id="d-title" name="title" autocomplete="organization-title" placeholder="Owner, Doula, Lead plumber…"></div>
+        <div class="field"><label for="d-title">Title <span class="opt">(optional)</span></label><input type="text" id="d-title" name="title" autocomplete="organization-title" placeholder="Owner, doula, student…"></div>
       </div>
       <div class="form-row">
-        <div class="field"><label for="d-business">Business</label><input type="text" id="d-business" name="business" autocomplete="organization" required></div>
-        <div class="field"><label for="d-email">Email you paid with</label><input id="d-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field only-business"><label for="d-business">Business <span class="opt">(optional)</span></label><input type="text" id="d-business" name="business" autocomplete="organization"></div>
+        <div class="field full-if-personal"><label for="d-email">Email you paid with</label><input id="d-email" name="email" type="email" autocomplete="email" required></div>
       </div>
       <div class="form-row">
-        <div class="field"><label for="d-phone">Phone for the card <span class="opt">(optional)</span></label><input id="d-phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="field"><label for="d-phone">Phone for the card <span class="opt">(optional)</span></label><input id="d-phone" name="phone" type="tel" autocomplete="tel" aria-describedby="d-phone-hint"><span class="hint" id="d-phone-hint">Leave it empty to keep your number off the card.</span></div>
         <div class="field"><label for="d-card-email">Email for the card <span class="opt">(if different)</span></label><input id="d-card-email" name="card_email" type="email"></div>
       </div>
-      <div class="field"><label for="d-links">Website, booking link and social pages <span class="opt">(optional)</span></label><textarea id="d-links" name="links" aria-describedby="d-links-hint"></textarea><span class="hint" id="d-links-hint">One link per line.</span></div>
+      <fieldset class="d-links"><legend>Links for your card</legend>
+        <p class="hint">Fill in the ones you want. A web address or your @name is fine.</p>
+        <div class="form-row">
+          <div class="field full-if-personal"><label for="d-website">Website</label><input type="text" id="d-website" name="website" autocomplete="url"></div>
+          <div class="field only-business"><label for="d-booking">Booking page</label><input type="text" id="d-booking" name="booking"></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="d-instagram">Instagram</label><input type="text" id="d-instagram" name="instagram"></div>
+          <div class="field"><label for="d-facebook">Facebook</label><input type="text" id="d-facebook" name="facebook"></div>
+        </div>
+        <details class="d-more"><summary><span>LinkedIn, TikTok, YouTube, WhatsApp<span class="only-business">, directions, reviews</span></span></summary><div>
+          <div class="form-row">
+            <div class="field"><label for="d-linkedin">LinkedIn</label><input type="text" id="d-linkedin" name="linkedin"></div>
+            <div class="field"><label for="d-tiktok">TikTok</label><input type="text" id="d-tiktok" name="tiktok"></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="d-youtube">YouTube</label><input type="text" id="d-youtube" name="youtube"></div>
+            <div class="field"><label for="d-whatsapp">WhatsApp number</label><input type="text" id="d-whatsapp" name="whatsapp" inputmode="tel"></div>
+          </div>
+          <div class="field only-business"><label for="d-address">Address for directions</label><input type="text" id="d-address" name="address" autocomplete="street-address" aria-describedby="d-address-hint"><span class="hint" id="d-address-hint">Your card is a public page, so use an address you’re happy for anyone to see.</span></div>
+          <div class="field only-business"><label for="d-reviews">Page where people review you</label><input type="text" id="d-reviews" name="reviews"></div>
+        </div></details>
+        <div class="field"><label for="d-first_links">Which links should come first?</label><input type="text" id="d-first_links" name="first_links" aria-describedby="d-first_links-hint"><span class="hint" id="d-first_links-hint">For example: Instagram, email, website. If you skip this, I’ll choose an order and you can change it in the draft.</span></div>
+        <div class="field"><label for="d-links">Any other links <span class="opt">(optional)</span></label><textarea id="d-links" name="links" aria-describedby="d-links-hint" style="min-height:84px"></textarea><span class="hint" id="d-links-hint">One link per line.</span></div>
+      </fieldset>
       <div class="form-row">
-        <div class="field"><label for="d-logo">Logo <span class="opt">(optional)</span></label><input id="d-logo" name="logo" type="file" accept=".png,.jpg,.jpeg,.svg,.pdf,.webp"></div>
-        <div class="field"><label for="d-photo">Photo of you <span class="opt">(optional)</span></label><input id="d-photo" name="photo" type="file" accept=".png,.jpg,.jpeg,.webp,.heic"></div>
+        <div class="field only-business"><label for="d-logo">Logo <span class="opt">(optional)</span></label><input id="d-logo" name="logo" type="file" accept=".png,.jpg,.jpeg,.svg,.pdf,.webp"></div>
+        <div class="field full-if-personal"><label for="d-photo">Photo of you <span class="opt">(optional)</span></label><input id="d-photo" name="photo" type="file" accept=".png,.jpg,.jpeg,.webp,.heic"></div>
       </div>
-      <p class="form-note" style="margin-top:-6px">Up to 8 MB for both files together. Bigger files can come by email.</p>
-      <div class="field"><label for="d-message">Anything else? <span class="opt">(optional)</span></label><textarea id="d-message" name="message" aria-describedby="d-message-hint"></textarea><span class="hint" id="d-message-hint">Colours you like, a line about what you do, or where you’ll hand the card out.</span></div>
+      <p class="form-note" style="margin-top:-6px">Up to 8 MB<span class="only-business"> for both files together</span>. Bigger files can come by email.</p>
+      <div class="field"><label for="d-message">Anything else? <span class="opt">(optional)</span></label><textarea id="d-message" name="message" aria-describedby="d-message-hint"></textarea><span class="hint" id="d-message-hint"><span class="only-business">Colours you like, a line</span><span class="only-personal">A line</span> about what you do, or where you’ll hand the card out.</span></div>
       <button class="btn btn-dark" type="submit">Send my details</button>
       <p class="form-note">I use your details and files only to make and look after your card. See the <a href="/privacy/">privacy policy</a>.</p>
     </form>
@@ -72,5 +105,6 @@
     <nav aria-label="Footer"><a href="/">Custom business apps</a><a href="/digital-business-card/">Digital business card</a><a href="/privacy/">Privacy policy</a></nav>
   </div>
 </footer>
+<script src="/assets/card-try.js"></script>
 </body>
 </html>

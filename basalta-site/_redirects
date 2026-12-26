@@ -29,3 +29,7 @@ https://www.doulaledger.ca/  /doula-ledger/  200!
 /digital-business-card/pay  https://buy.stripe.com/dRmeVcak22JwbsW4cY7EQ01  302!
 /digital-business-card/pay-team  https://buy.stripe.com/dRmdR8eAifwidB44cY7EQ03  302!
 /digital-business-card/pay-motion  https://buy.stripe.com/5kQcN4fEm3NAaoS5h27EQ02  302!
+# $99 personal card: Stripe payment link in the Basalta Stripe account (made 2026-12-25). It returns to
+# https://basalta.ca/digital-business-card/thanks/?card=personal, so the order arrives marked personal. Keep that ending.
+# If it is ever turned off, put "# " in front of the next line and its page asks people to order by email again.
+/digital-business-card/pay-personal  https://buy.stripe.com/4gMaEWak2gAmeF87pa7EQ04  302!

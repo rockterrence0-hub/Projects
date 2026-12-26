@@ -1,0 +1,35 @@
+/* Terry's own card fits one screen: a little closer together than the samples when the window is short. After card.css and card-links.css. */
+@media (min-width:521px) and (max-height:1040px){
+  .cd{padding:12px}
+  .cd-card{padding:14px 18px 12px;border-radius:26px}
+  .cd-id{padding:4px 0 0}
+  .cd-pw{width:88px;height:88px;margin-bottom:10px}
+  .cd-photo{padding:3px;box-shadow:0 0 0 5px rgba(243,194,79,.10),0 10px 24px -10px rgba(0,0,0,.55)}
+  .cd-photo img{border-width:3px}
+  .cd-id h1{font-size:32px}
+  .cd-role{margin-top:4px}
+  .cd-line{margin-top:8px;line-height:1.4}
+  .cd-save{min-height:50px;margin:12px 0 8px}
+  .cd .lk{--ts:58px;row-gap:9px}
+  .cd .lk-read{margin-top:4px}
+  .cd-qr{margin-top:10px;padding:10px;gap:14px;border-radius:18px}
+  .cd-qr-tile{width:80px;height:80px;padding:4px;border-radius:12px}
+  .cd-qr-mark{width:21px;height:21px;border-radius:5px}
+  .cd-qr-mark img{width:17px;height:17px}
+  .cd-foot{margin-top:10px;padding-top:10px}
+}
+/* Safari with its bars showing, or a small laptop */
+@media (max-height:760px){
+  .cd{padding:max(6px,env(safe-area-inset-top)) max(10px,env(safe-area-inset-right)) max(6px,env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left))}
+  .cd-card{padding:10px 16px}
+  .cd-id{padding:0}
+  .cd-pw{width:72px;height:72px;margin-bottom:7px}
+  .cd-id h1{font-size:28px}
+  .cd-role{margin-top:2px}
+  .cd-line{margin-top:6px;font-size:15px;line-height:1.35}
+  .cd-save{min-height:46px;margin:10px 0 4px}
+  .cd .lk{--ts:54px;padding-top:2px;row-gap:6px}
+  .cd .lk-read{margin-top:0}
+  .cd-qr{margin-top:4px;padding:8px}
+  .cd-foot{margin-top:8px;padding-top:8px}
+}
